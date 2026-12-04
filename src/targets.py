@@ -200,12 +200,18 @@ def add_annual_reports(off: pd.DataFrame, sub: pd.DataFrame, months: int = 18) -
     return off.assign(AR_AFTER=off.index.isin(m.loc[hit, "FILE_NUMBER"]))
 
 
-def add_formd(off: pd.DataFrame, formd: pd.DataFrame, months: int = 24) -> pd.DataFrame:
+def add_formd(off: pd.DataFrame, formd: pd.DataFrame, months: int = 24,
+              gap_days: int = 0) -> pd.DataFrame:
     """Flag Form D filings (new notices, type D) by the same CIK relative to the campaign.
 
     ``FD_BEFORE``: filed before the Form C; ``FD_DURING``: between the Form C and the
     deadline (parallel offering, not follow-on); ``Y_FORMD``: within ``months`` after
     the deadline. ``FD_WINDOW_COMPLETE`` is False when the window extends past the data.
+
+    ``gap_days`` > 0 starts the ``Y_FORMD`` window that many days after the deadline
+    (robustness check: a Form D filed right after the campaign is often a Reg D offering
+    run alongside it rather than a later round). ``FD_BEFORE`` and ``FD_DURING`` do not
+    depend on it.
     """
     fd = formd[formd.SUBMISSIONTYPE == "D"][["CIK", "DATE"]]
     end = off.DEADLINE.fillna(off.C_DATE + pd.Timedelta(days=120))
@@ -214,7 +220,8 @@ def add_formd(off: pd.DataFrame, formd: pd.DataFrame, months: int = 24) -> pd.Da
     flags = {
         "FD_BEFORE": m.DATE < m.START,
         "FD_DURING": (m.DATE >= m.START) & (m.DATE <= m.END),
-        "Y_FORMD": (m.DATE > m.END) & (m.DATE <= m.END + pd.DateOffset(months=months)),
+        "Y_FORMD": (m.DATE > m.END + pd.Timedelta(days=gap_days))
+                   & (m.DATE <= m.END + pd.DateOffset(months=months)),
     }
     off = off.assign(**{k: off.index.isin(m.loc[v, "FILE_NUMBER"]) for k, v in flags.items()})
     off["FD_WINDOW_COMPLETE"] = end + pd.DateOffset(months=months) <= formd.DATE.max()

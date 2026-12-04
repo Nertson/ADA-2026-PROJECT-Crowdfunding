@@ -15,22 +15,24 @@ import pandas as pd
 from sklearn.base import clone
 from sklearn.cluster import KMeans
 from sklearn.compose import ColumnTransformer
-from sklearn.ensemble import HistGradientBoostingClassifier
+from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.inspection import permutation_importance
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import average_precision_score, roc_auc_score, silhouette_score
 from sklearn.model_selection import GridSearchCV, TimeSeriesSplit
+from sklearn.neighbors import KNeighborsClassifier
 from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
-from src.features import CATEGORICAL_FEATURES, NUMERIC_FEATURES
+from src.features import CATEGORICAL_FEATURES, NUMERIC_FEATURES, REFERENCE_END
 
 SEED = 0
 # Train on campaigns whose initial Form C was filed before this date, test on the rest.
-SPLIT_DATE = pd.Timestamp("2022-01-01")
+# The same date fixes the category levels in src.features (REFERENCE_END).
+SPLIT_DATE = REFERENCE_END
 CV_SPLITS = 4        # expanding-window folds inside the training period
 CV_SCORING = "roc_auc"
 N_BOOT = 1000        # bootstrap resamples of the test set
@@ -61,6 +63,18 @@ def temporal_split(df: pd.DataFrame, date_col: str = "C_DATE",
     return df[df[date_col] < cutoff], df[df[date_col] >= cutoff]
 
 
+def label_known_before(df: pd.DataFrame, cutoff: pd.Timestamp = SPLIT_DATE,
+                       months: int = 24) -> pd.Series:
+    """True for campaigns whose Form D window (deadline + ``months``) closed before ``cutoff``.
+
+    With the main split, late training campaigns have labels observed only after the
+    test period starts. Training on these rows only mimics a model built on the
+    cutoff date with the labels known then (a stricter, smaller training set).
+    """
+    end = df.DEADLINE.fillna(df.C_DATE + pd.Timedelta(days=120)) + pd.DateOffset(months=months)
+    return end < cutoff
+
+
 def make_preprocessor(num: list[str] = NUMERIC_FEATURES,
                       cat: list[str] = CATEGORICAL_FEATURES) -> ColumnTransformer:
     """Median imputation + missing-value indicators + scaling for numbers; one-hot for categories.
@@ -77,31 +91,45 @@ def model_specs(seed: int = SEED) -> dict[str, tuple[object, dict]]:
     """Model name -> (estimator, small hyper-parameter grid).
 
     ``class_weight="balanced"`` gives the rare class the same total weight as the
-    frequent one. ``MLPClassifier`` has no such option; ranking metrics (ROC-AUC,
-    average precision) do not need it. The network does not use its built-in early
-    stopping, which monitors accuracy on a held-out slice: with 8 % positives it stops
-    as soon as it predicts "no Form D" for everyone. It trains until the training loss
-    stops improving (at most 1,000 epochs), and its grid contains strong L2 penalties
-    (``alpha``) to prevent over-fitting instead.
+    frequent one. ``MLPClassifier`` and ``KNeighborsClassifier`` have no such option;
+    ranking metrics (ROC-AUC, average precision) do not need it. The network does not
+    use its built-in early stopping, which monitors accuracy on a held-out slice: with
+    8 % positives it stops as soon as it predicts "no Form D" for everyone. It trains
+    until the training loss stops improving (at most 1,000 epochs), and its grid
+    contains strong L2 penalties (``alpha``) to prevent over-fitting instead.
+
+    Grids were widened after a first run so that the chosen values sit inside them.
+    A choice still on an edge is reported in 05_models rather than chased further:
+    the strongest penalty winning for the success target means the inputs carry
+    little signal there, which is itself a result.
+    ``n_neighbors`` stops at 500, below the size of the smallest training fold.
     """
     return {
         "Logistic": (LogisticRegression(class_weight="balanced", max_iter=5000),
-                     {"C": [0.001, 0.01, 0.1, 1.0]}),
+                     {"C": [0.00001, 0.0001, 0.001, 0.01, 0.1, 1.0, 10.0, 100.0]}),
         "Decision tree": (DecisionTreeClassifier(class_weight="balanced", random_state=seed),
-                          {"max_depth": [3, 5, 8], "min_samples_leaf": [20, 100]}),
+                          {"max_depth": [2, 3, 5, 8, 12], "min_samples_leaf": [20, 100, 300]}),
+        "Random forest": (RandomForestClassifier(
+            n_estimators=300, class_weight="balanced_subsample", n_jobs=1, random_state=seed),
+            {"max_depth": [5, 10, None], "min_samples_leaf": [2, 5, 20, 50, 100]}),
         "Gradient boosting": (HistGradientBoostingClassifier(
             class_weight="balanced", max_iter=200, early_stopping=False, random_state=seed),
-            {"learning_rate": [0.03, 0.1], "max_leaf_nodes": [7, 31], "min_samples_leaf": [50]}),
+            {"learning_rate": [0.03, 0.1], "max_leaf_nodes": [2, 4, 7, 31, 63], "min_samples_leaf": [50]}),
+        "kNN": (KNeighborsClassifier(),
+                {"n_neighbors": [25, 100, 300, 500], "weights": ["uniform", "distance"]}),
         "Neural network": (MLPClassifier(max_iter=1000, random_state=seed),
-                           {"hidden_layer_sizes": [(16,), (32, 16)], "alpha": [1.0, 10.0, 30.0]}),
+                           {"hidden_layer_sizes": [(16,), (32, 16)],
+                            "alpha": [0.3, 1.0, 10.0, 30.0, 100.0]}),
     }
 
 
 def fit_models(train: pd.DataFrame, target: str, num: list[str] = NUMERIC_FEATURES,
                cat: list[str] = CATEGORICAL_FEATURES, seed: int = SEED,
-               n_splits: int = CV_SPLITS) -> tuple[dict[str, Pipeline], pd.DataFrame]:
+               n_splits: int = CV_SPLITS, names: list[str] | None = None,
+               ) -> tuple[dict[str, Pipeline], pd.DataFrame]:
     """Tune every model by time-ordered cross-validation on ``train``, refit the best on all of it.
 
+    ``names`` restricts the run to some models of :func:`model_specs` (robustness checks).
     Returns the fitted pipelines and a table of cross-validated scores for every grid point.
     """
     check_no_leak(num, cat)
@@ -109,6 +137,8 @@ def fit_models(train: pd.DataFrame, target: str, num: list[str] = NUMERIC_FEATUR
     cv = TimeSeriesSplit(n_splits=n_splits)
     fitted, rows = {}, []
     for name, (est, grid) in model_specs(seed).items():
+        if names is not None and name not in names:
+            continue
         pipe = Pipeline([("prep", make_preprocessor(num, cat)), ("model", clone(est))])
         search = GridSearchCV(pipe, {f"model__{k}": v for k, v in grid.items()},
                               scoring=CV_SCORING, cv=cv, n_jobs=-1, refit=True)
@@ -137,16 +167,24 @@ def top_share(y: np.ndarray, s: np.ndarray, q: float = 0.10) -> float:
 METRICS = {"ROC-AUC": roc_auc_score, "PR-AUC": average_precision_score, "Top-10% rate": top_share}
 
 
-def evaluate(y: pd.Series, scores: pd.DataFrame, reference: str = "Logistic",
-             n_boot: int = N_BOOT, seed: int = SEED) -> pd.DataFrame:
+def evaluate(y: pd.Series, scores: pd.DataFrame, groups: pd.Series | None = None,
+             reference: str = "Logistic", n_boot: int = N_BOOT, seed: int = SEED) -> pd.DataFrame:
     """Test-set metrics with 95 % percentile bootstrap intervals.
 
-    The same resampled campaigns are used for every model, so the difference with
-    ``reference`` (column ``diff_*``) is a paired comparison.
+    With ``groups`` (the issuer CIK), whole issuers are resampled rather than single
+    campaigns: campaigns of one issuer are not independent, and resampling them
+    together keeps the intervals honest. The same resamples are used for every model,
+    so the difference with ``reference`` (columns ``diff_*``) is a paired comparison.
     """
     y = np.asarray(y).astype(int)
     rng = np.random.default_rng(seed)
-    idx = rng.integers(0, len(y), size=(n_boot, len(y)))
+    if groups is None:
+        idx = [rng.integers(0, len(y), size=len(y)) for _ in range(n_boot)]
+    else:
+        codes = pd.factorize(pd.Series(groups).fillna("missing"))[0]
+        members = pd.Series(np.arange(len(y))).groupby(codes).apply(np.array).to_list()
+        idx = [np.concatenate([members[g] for g in rng.integers(0, len(members), len(members))])
+               for _ in range(n_boot)]
     rows = []
     for metric, f in METRICS.items():
         point = {m: f(y, scores[m].to_numpy()) for m in scores}

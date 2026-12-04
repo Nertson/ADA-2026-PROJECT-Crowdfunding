@@ -37,8 +37,14 @@ CPI_BASE_YEAR = 2024  # amounts are expressed in average-2024 dollars
 FRED_LAGS = {"NASDAQCOM": 1, "VIXCLS": 1, "FEDFUNDS": 1,
              "UMCSENT": 2, "BABATOTALSAUS": 2, "CPIAUCSL": 2}
 
-# Platforms (COMMISSIONCIK) grouped by brand; platforms with fewer than
-# MIN_PLATFORM_CAMPAIGNS campaigns are pooled as "Other".
+# Category levels (top states, platforms kept apart) are chosen from campaigns filed
+# before this date only, the start of the test period in src.models, so the test
+# period never shapes how the inputs are coded.
+REFERENCE_END = pd.Timestamp("2022-01-01")
+
+# Platforms (COMMISSIONCIK) grouped by brand (names checked against COMPANYNAME in
+# ISSUER_INFORMATION); platforms with fewer than MIN_PLATFORM_CAMPAIGNS campaigns
+# before REFERENCE_END are pooled as "Other".
 PLATFORM_BRANDS = {
     "0001670254": "Wefunder", "0001665160": "StartEngine", "0001725012": "StartEngine",
     "0001705726": "Honeycomb", "0001746059": "Mainvest", "0001751525": "Republic",
@@ -224,12 +230,13 @@ def build_features(off: pd.DataFrame, dis: pd.DataFrame, iss: pd.DataFrame,
     out["LEGAL_FORM"] = i.LEGALSTATUSFORM.map(
         {"Corporation": "Corporation", "Limited Liability Company": "LLC"}).fillna("Other")
     out["DELAWARE"] = (i.JURISDICTIONORGANIZATION == "DE").astype(float)
+    ref = (off.C_DATE < REFERENCE_END).to_numpy()
     state = i.STATEORCOUNTRY.fillna("Other")
-    top_states = state.value_counts().index[:10]
+    top_states = state[ref].value_counts().index[:10]
     out["STATE"] = state.where(state.isin(top_states), "Other")
     brand = i.COMMISSIONCIK.str.zfill(10).map(PLATFORM_BRANDS).fillna("Other")
-    small = brand.map(brand.value_counts()) < MIN_PLATFORM_CAMPAIGNS
-    out["PLATFORM"] = brand.mask(small, "Other")
+    kept = brand[ref].value_counts().loc[lambda n: n >= MIN_PLATFORM_CAMPAIGNS].index
+    out["PLATFORM"] = brand.where(brand.isin(kept), "Other")
     out["N_PRIOR_CF"] = prior_campaigns(off)
 
     # Calendar and regulatory periods (by Form C filing date).
