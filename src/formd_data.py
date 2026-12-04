@@ -47,3 +47,25 @@ def filings_by_cik() -> pd.DataFrame:
     out["DATE"] = parse_dates(out.FILING_DATE.str.strip())
     out["CIK"] = out.CIK.str.strip().str.zfill(10)
     return out.drop_duplicates(["ACCESSIONNUMBER", "CIK"])
+
+
+_PREV = ["ISSUER_PREVIOUSNAME_1", "ISSUER_PREVIOUSNAME_2", "ISSUER_PREVIOUSNAME_3",
+         "EDGAR_PREVIOUSNAME_1", "EDGAR_PREVIOUSNAME_2", "EDGAR_PREVIOUSNAME_3"]
+
+
+def filings_detail() -> pd.DataFrame:
+    """One row per (live Form D filing, issuer): type, date, Form D file number, amount sold, names.
+
+    Used by the pre-registered extension (reports/preregistration.md): amounts for the
+    $1M target, entity and previous names for matching issuers that changed CIK.
+    """
+    sub = read_table("FORMDSUBMISSION",
+                     ["ACCESSIONNUMBER", "FILE_NUM", "FILING_DATE", "SUBMISSIONTYPE", "TESTORLIVE"])
+    sub = sub[sub.TESTORLIVE.fillna("LIVE").str.upper() == "LIVE"].drop(columns=["TESTORLIVE", "QUARTER"])
+    iss = read_table("ISSUERS", ["ACCESSIONNUMBER", "CIK", "ENTITYNAME", "STATEORCOUNTRY", *_PREV])
+    off = read_table("OFFERING", ["ACCESSIONNUMBER", "TOTALAMOUNTSOLD"]).drop(columns="QUARTER")
+    out = iss.drop(columns="QUARTER").merge(sub, on="ACCESSIONNUMBER").merge(off, on="ACCESSIONNUMBER", how="left")
+    out["DATE"] = parse_dates(out.FILING_DATE.str.strip())
+    out["CIK"] = out.CIK.str.strip().str.zfill(10)
+    out["AMOUNT_SOLD"] = pd.to_numeric(out.TOTALAMOUNTSOLD, errors="coerce")
+    return out.drop(columns=["FILING_DATE", "TOTALAMOUNTSOLD"]).drop_duplicates(["ACCESSIONNUMBER", "CIK"])

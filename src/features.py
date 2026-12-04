@@ -263,3 +263,63 @@ def prior_campaigns(off: pd.DataFrame) -> pd.Series:
     order = off.reset_index().sort_values(["CIK", "C_DATE", "FILE_NUMBER"])
     n = order.groupby("CIK").cumcount()
     return pd.Series(n.to_numpy(), index=order.FILE_NUMBER).reindex(off.index).astype(float)
+
+
+# --- Extension fixed in reports/preregistration.md ----------------------------------
+# Variable groups added to the main features in notebooks/06_extended.ipynb. A group is
+# kept only if it raises the cross-validated ROC-AUC (see the pre-registration).
+# The sector group (SIC code) was dropped: only 2 of a random sample of 50 issuers have
+# a SIC code in EDGAR (threshold: 70 %).
+EXTENDED_GROUPS = {
+    "team": ["N_SIGNERS", "HAS_CFO"],
+    "balance-sheet growth": ["ASSET_GROWTH", "CASH_GROWTH", "DEBT_GROWTH"],
+    "reach": ["N_JURISDICTIONS"],
+    "location": ["VC_HUB"],
+}
+EXTENDED_FEATURES = [c for cols in EXTENDED_GROUPS.values() for c in cols]
+
+_CFO = re.compile(r"\bcfo\b|chief financial|finance|treasurer", re.I)
+# The three largest U.S. venture-capital hubs, cities fixed in the pre-registration.
+VC_HUB_CITIES = {
+    "CA": {"SAN FRANCISCO", "OAKLAND", "BERKELEY", "SAN JOSE", "PALO ALTO", "MOUNTAIN VIEW",
+           "MENLO PARK", "REDWOOD CITY", "SAN MATEO", "SUNNYVALE", "SANTA CLARA", "CUPERTINO",
+           "EMERYVILLE", "SOUTH SAN FRANCISCO"},
+    "NY": {"NEW YORK", "BROOKLYN", "QUEENS", "BRONX", "STATEN ISLAND", "LONG ISLAND CITY"},
+    "MA": {"BOSTON", "CAMBRIDGE", "SOMERVILLE"},
+}
+
+
+def _city(city: pd.Series) -> pd.Series:
+    """Upper case, no punctuation, single spaces ("New York, " -> "NEW YORK")."""
+    return city.fillna("").str.upper().str.replace(r"[^A-Z ]", " ", regex=True).str.split().str.join(" ")
+
+
+def extended_features(off: pd.DataFrame, dis: pd.DataFrame, iss: pd.DataFrame,
+                      sig: pd.DataFrame, jur: pd.DataFrame) -> pd.DataFrame:
+    """The pre-registered extension variables, from the initial Form C of each campaign.
+
+    ``sig`` and ``jur`` are the stacked SIGNATURE and ISSUER_JURISDICTIONS tables.
+    """
+    acc = off.ACCESSION_NUMBER
+    d = dis.drop_duplicates("ACCESSION_NUMBER").set_index("ACCESSION_NUMBER")
+    i = iss.drop_duplicates("ACCESSION_NUMBER").set_index("ACCESSION_NUMBER")
+    num = lambda col: pd.to_numeric(acc.map(d[col]), errors="coerce")
+    out = pd.DataFrame(index=off.index)
+
+    s = sig[sig.ACCESSION_NUMBER.isin(set(acc))]
+    out["N_SIGNERS"] = acc.map(s.groupby("ACCESSION_NUMBER").PERSONSIGNATURE.nunique()).astype(float)
+    out["HAS_CFO"] = acc.map(s.groupby("ACCESSION_NUMBER").PERSONTITLE.apply(
+        lambda t: float(t.fillna("").str.contains(_CFO).any())))
+
+    debt_now = num("SHORTTERMDEBTMRECENTFISCALYEAR") + num("LONGTERMDEBTRECENTFISCALYEAR")
+    debt_before = num("SHORTTERMDEBTPRIORFISCALYEAR") + num("LONGTERMDEBTPRIORFISCALYEAR")
+    out["ASSET_GROWTH"] = sym_growth(num("TOTALASSETMOSTRECENTFISCALYEAR"), num("TOTALASSETPRIORFISCALYEAR"))
+    out["CASH_GROWTH"] = sym_growth(num("CASHEQUIMOSTRECENTFISCALYEAR"), num("CASHEQUIPRIORFISCALYEAR"))
+    out["DEBT_GROWTH"] = sym_growth(debt_now, debt_before)
+
+    j = jur[jur.ACCESSION_NUMBER.isin(set(acc))]
+    out["N_JURISDICTIONS"] = acc.map(j.groupby("ACCESSION_NUMBER").ISSUEJURISDICTIONSECUROFFERING.nunique()).astype(float)
+
+    city, state = _city(acc.map(i.CITY)), acc.map(i.STATEORCOUNTRY).fillna("")
+    out["VC_HUB"] = [float(c in VC_HUB_CITIES.get(st, ())) for c, st in zip(city, state)]
+    return out

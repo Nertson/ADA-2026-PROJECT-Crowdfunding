@@ -249,3 +249,63 @@ def add_formd(off: pd.DataFrame, formd: pd.DataFrame, months: int = 24,
     off = off.assign(**{k: off.index.isin(m.loc[v, "FILE_NUMBER"]) for k, v in flags.items()})
     off["FD_WINDOW_COMPLETE"] = end + pd.DateOffset(months=months) <= formd.DATE.max()
     return off
+
+
+# --- Extension targets fixed in reports/preregistration.md ---------------------------
+_LEGAL_SUFFIX = re.compile(
+    r"\b(?:the|inc|incorporated|llc|l l c|corp|corporation|co|company|ltd|limited|lp|llp|pbc|plc)\b")
+
+
+def normalise_name(name: pd.Series) -> pd.Series:
+    """Lower case, no punctuation, no legal suffix ("The Acme Co., Inc." -> "acme")."""
+    s = name.fillna("").str.lower().str.replace(r"[^a-z0-9 ]", " ", regex=True)
+    return s.str.replace(_LEGAL_SUFFIX, " ", regex=True).str.split().str.join(" ")
+
+
+def _windows(off: pd.DataFrame, months: int) -> pd.DataFrame:
+    end = off.DEADLINE.fillna(off.C_DATE + pd.Timedelta(days=120))
+    return pd.DataFrame({"FILE_NUMBER": off.index, "CIK": off.CIK.values, "END": end.values,
+                         "STOP": (end + pd.DateOffset(months=months)).values})
+
+
+def add_formd_1m(off: pd.DataFrame, detail: pd.DataFrame, months: int = 24,
+                 threshold: float = 1e6) -> pd.Series:
+    """``Y_FORMD_1M``: a follow-on Form D whose offering reports at least ``threshold`` sold.
+
+    The amount is the largest ``AMOUNT_SOLD`` over the notice and its amendments with the
+    same Form D file number, among those filed by the end of the window (deadline + ``months``).
+    ``detail`` comes from :func:`src.formd_data.filings_detail`.
+    """
+    w = _windows(off, months)
+    notices = detail[detail.SUBMISSIONTYPE == "D"][["CIK", "DATE", "FILE_NUM"]]
+    m = w.merge(notices, on="CIK")
+    m = m[(m.DATE > m.END) & (m.DATE <= m.STOP)]
+    amounts = m[["FILE_NUMBER", "FILE_NUM", "STOP"]].merge(
+        detail[["FILE_NUM", "DATE", "AMOUNT_SOLD"]].dropna(subset=["FILE_NUM"]), on="FILE_NUM")
+    amounts = amounts[amounts.DATE <= amounts.STOP]
+    best = amounts.groupby("FILE_NUMBER").AMOUNT_SOLD.max()
+    return pd.Series(off.index.isin(best[best >= threshold].index), index=off.index, name="Y_FORMD_1M")
+
+
+def add_formd_by_name(off: pd.DataFrame, names: pd.DataFrame, detail: pd.DataFrame,
+                      months: int = 24) -> pd.Series:
+    """``Y_FORMD_NAME``: a follow-on Form D by the same CIK, or by another CIK with the same name.
+
+    ``names`` holds the issuer name (``NAMEOFISSUER``) and state (``STATEORCOUNTRY``) of the
+    initial Form C, indexed like ``off``. A Form D notice matches when its entity name or
+    one of its previous names equals the issuer's name after :func:`normalise_name`, and
+    its state is the issuer's state.
+    """
+    w = _windows(off, months).assign(NAME=normalise_name(names.NAMEOFISSUER).values,
+                                     STATE=names.STATEORCOUNTRY.fillna("").values)
+    notices = detail[detail.SUBMISSIONTYPE == "D"]
+    by_name = []
+    for col in ["ENTITYNAME", *[c for c in notices.columns if "PREVIOUSNAME" in c]]:
+        n = notices[["DATE", "STATEORCOUNTRY", col]].assign(NAME=normalise_name(notices[col]))
+        by_name.append(n[n.NAME != ""][["NAME", "STATEORCOUNTRY", "DATE"]])
+    by_name = pd.concat(by_name).drop_duplicates()
+    m = w[w.NAME != ""].merge(by_name, left_on=["NAME", "STATE"], right_on=["NAME", "STATEORCOUNTRY"])
+    hit_name = set(m.loc[(m.DATE > m.END) & (m.DATE <= m.STOP), "FILE_NUMBER"])
+    c = w.merge(notices[["CIK", "DATE"]], on="CIK")
+    hit_cik = set(c.loc[(c.DATE > c.END) & (c.DATE <= c.STOP), "FILE_NUMBER"])
+    return pd.Series(off.index.isin(hit_name | hit_cik), index=off.index, name="Y_FORMD_NAME")
