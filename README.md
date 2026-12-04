@@ -15,12 +15,14 @@ issuer raises a Regulation D round (Form D) within 24 months?
 | `src/targets.py` | Builds the success and Form D targets |
 | `src/features.py` | Builds the explanatory variables (Form C terms and financials, issuer, platform, regulatory periods, lagged FRED series, constant dollars) |
 | `src/explore.py` | Helpers for descriptive rates and plots |
+| `src/models.py` | Time split, leakage-free preprocessing pipeline, model grids, time-ordered tuning, bootstrap evaluation, permutation importance, k-means scan |
 | `src/edgar_review.py` | Fetches the EDGAR filings of the 50 sampled offerings → `data/processed/edgar_evidence.txt`, for a blind review of the success target |
 | `notebooks/00_feasibility.ipynb` | Checks the data can support the research question |
 | `notebooks/02_clean.ipynb` | Builds the offering table → `data/processed/offerings.parquet` |
 | `notebooks/03_features.ipynb` | Builds the explanatory variables → `data/processed/features.parquet` |
 | `notebooks/04_explore.ipynb` | Descriptive statistics, missing values, distributions, Form D and success rates by year/platform/security, correlations |
-| `data/processed/` | Derived files: `*.parquet` are rebuilt, not committed; `manual_check_sample.csv` (50 sampled offerings), `edgar_evidence.txt` and `llm_review.csv` (blind review, see below) are committed |
+| `notebooks/05_models.ipynb` | Logistic regression, decision tree, gradient boosting and neural network for the Form D target (main) and success (secondary), trained on 2016–2021 and tested on 2022 onwards; PCA + k-means on financial ratios. Saves metrics, test predictions, importances, coefficients and clusters as CSV in `data/processed/` |
+| `data/processed/` | Derived files: `*.parquet` are rebuilt, not committed; `model_*.csv`, `pca_*.csv`, `kmeans_scan.csv`, `cluster_*.csv` are the model results read by the figures notebook; `manual_check_sample.csv` (50 sampled offerings), `edgar_evidence.txt` and `llm_review.csv` (blind review, see below) are committed |
 | `reports/llm_review_prompt.md` | Prompt and settings of the blind LLM review |
 | `paper/` | Paper (SIAM style) |
 
@@ -38,6 +40,7 @@ Then run the notebooks in order, each top to bottom in a fresh kernel.
 | `02_clean` | ~1–2 min | < 4 GB |
 | `03_features` | < 1 min | < 4 GB |
 | `04_explore` | < 1 min | < 2 GB |
+| `05_models` | ~1 min (uses all CPU cores) | < 2 GB |
 
 Times measured on a laptop (Apple Silicon); Nuvolos may be slower.
 

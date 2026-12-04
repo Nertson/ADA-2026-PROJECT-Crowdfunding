@@ -1,0 +1,61 @@
+model,params,cv_mean,cv_std,best,target
+Logistic,{'C': 0.001},0.7420895648615065,0.01864491365355299,False,Y_FORMD
+Logistic,{'C': 0.01},0.7454621030745219,0.017569338863703994,True,Y_FORMD
+Logistic,{'C': 0.1},0.7286452239666615,0.028201965625685776,False,Y_FORMD
+Logistic,{'C': 1.0},0.7118977714600265,0.039154321653533365,False,Y_FORMD
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 20}",0.6703254075802191,0.04928783801068157,False,Y_FORMD
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 100}",0.6885881079171429,0.02729102597538037,False,Y_FORMD
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 20}",0.6806001178156788,0.027075381934791226,False,Y_FORMD
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 100}",0.6917251578511711,0.03163474228970241,True,Y_FORMD
+Decision tree,"{'max_depth': 8, 'min_samples_leaf': 20}",0.655680801260436,0.03149867913992977,False,Y_FORMD
+Decision tree,"{'max_depth': 8, 'min_samples_leaf': 100}",0.6874138605666136,0.028616615924447503,False,Y_FORMD
+Gradient boosting,"{'learning_rate': 0.03, 'max_leaf_nodes': 7, 'min_samples_leaf': 50}",0.7084850224861476,0.03611267908712653,False,Y_FORMD
+Gradient boosting,"{'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 50}",0.7138280747991008,0.038880723493822864,True,Y_FORMD
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 7, 'min_samples_leaf': 50}",0.6969947705001392,0.04050567364709379,False,Y_FORMD
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 50}",0.6987294505902321,0.02771175618252965,False,Y_FORMD
+Neural network,"{'alpha': 1.0, 'hidden_layer_sizes': (16,)}",0.6778130463750005,0.05636842532112682,False,Y_FORMD
+Neural network,"{'alpha': 1.0, 'hidden_layer_sizes': (32, 16)}",0.6023801934739202,0.062331187993507134,False,Y_FORMD
+Neural network,"{'alpha': 10.0, 'hidden_layer_sizes': (16,)}",0.7451147861166516,0.017899924773604727,True,Y_FORMD
+Neural network,"{'alpha': 10.0, 'hidden_layer_sizes': (32, 16)}",0.7380540296410348,0.016945483935073117,False,Y_FORMD
+Neural network,"{'alpha': 30.0, 'hidden_layer_sizes': (16,)}",0.7277718295505304,0.01769243072879244,False,Y_FORMD
+Neural network,"{'alpha': 30.0, 'hidden_layer_sizes': (32, 16)}",0.7108809027724534,0.019262368005370997,False,Y_FORMD
+Logistic,{'C': 0.001},0.6913497261047847,0.06283160993829756,True,Y_SUCCESS
+Logistic,{'C': 0.01},0.6874578716176633,0.06185878651528088,False,Y_SUCCESS
+Logistic,{'C': 0.1},0.6818764596958093,0.07107023649046117,False,Y_SUCCESS
+Logistic,{'C': 1.0},0.6876083712246871,0.06788784578567718,False,Y_SUCCESS
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 20}",0.6723590535416433,0.052552031679993,True,Y_SUCCESS
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 100}",0.6651019676290508,0.05516418178476016,False,Y_SUCCESS
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 20}",0.6589701002280348,0.06632001449344663,False,Y_SUCCESS
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 100}",0.6663415103970506,0.062387299511245733,False,Y_SUCCESS
+Decision tree,"{'max_depth': 8, 'min_samples_leaf': 20}",0.6596639766147651,0.05955305605128859,False,Y_SUCCESS
+Decision tree,"{'max_depth': 8, 'min_samples_leaf': 100}",0.6681950287987171,0.06069631738395447,False,Y_SUCCESS
+Gradient boosting,"{'learning_rate': 0.03, 'max_leaf_nodes': 7, 'min_samples_leaf': 50}",0.697387432712797,0.058139175441461965,True,Y_SUCCESS
+Gradient boosting,"{'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 50}",0.685407952651059,0.0511324976036079,False,Y_SUCCESS
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 7, 'min_samples_leaf': 50}",0.6772097112032488,0.046738377778084664,False,Y_SUCCESS
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 50}",0.6672356503229978,0.04616954505065663,False,Y_SUCCESS
+Neural network,"{'alpha': 1.0, 'hidden_layer_sizes': (16,)}",0.6754677609150388,0.06422638911708209,False,Y_SUCCESS
+Neural network,"{'alpha': 1.0, 'hidden_layer_sizes': (32, 16)}",0.611945133007217,0.07947249328797672,False,Y_SUCCESS
+Neural network,"{'alpha': 10.0, 'hidden_layer_sizes': (16,)}",0.6874255152718892,0.06308712259520902,False,Y_SUCCESS
+Neural network,"{'alpha': 10.0, 'hidden_layer_sizes': (32, 16)}",0.6898324201206458,0.06259583053995504,False,Y_SUCCESS
+Neural network,"{'alpha': 30.0, 'hidden_layer_sizes': (16,)}",0.6940721247647846,0.06149554300812535,True,Y_SUCCESS
+Neural network,"{'alpha': 30.0, 'hidden_layer_sizes': (32, 16)}",0.6924191095884948,0.061132475597181005,False,Y_SUCCESS
+Logistic,{'C': 0.001},0.7372757611158108,0.05326384819445012,False,Y_SUCCESS (robustness)
+Logistic,{'C': 0.01},0.7650057561248785,0.060910673593633544,False,Y_SUCCESS (robustness)
+Logistic,{'C': 0.1},0.7915418181476792,0.05748551956692169,False,Y_SUCCESS (robustness)
+Logistic,{'C': 1.0},0.7974714834033522,0.05277037612224008,True,Y_SUCCESS (robustness)
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 20}",0.7107481749558058,0.07024026422262984,False,Y_SUCCESS (robustness)
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 100}",0.7047047045083537,0.05720714381328348,False,Y_SUCCESS (robustness)
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 20}",0.7401627888762504,0.07641562756103583,True,Y_SUCCESS (robustness)
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 100}",0.7186975126424766,0.07329092113831705,False,Y_SUCCESS (robustness)
+Decision tree,"{'max_depth': 8, 'min_samples_leaf': 20}",0.7394189391089939,0.07570913414579374,False,Y_SUCCESS (robustness)
+Decision tree,"{'max_depth': 8, 'min_samples_leaf': 100}",0.7224510657756904,0.07498121025710996,False,Y_SUCCESS (robustness)
+Gradient boosting,"{'learning_rate': 0.03, 'max_leaf_nodes': 7, 'min_samples_leaf': 50}",0.7956949841296657,0.05717932629451648,True,Y_SUCCESS (robustness)
+Gradient boosting,"{'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 50}",0.787233430380379,0.05505464079311595,False,Y_SUCCESS (robustness)
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 7, 'min_samples_leaf': 50}",0.7916195779589005,0.05266882527033611,False,Y_SUCCESS (robustness)
+Gradient boosting,"{'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 50}",0.7769169488788816,0.053446911216387276,False,Y_SUCCESS (robustness)
+Neural network,"{'alpha': 1.0, 'hidden_layer_sizes': (16,)}",0.7623845979256441,0.06629519314584294,True,Y_SUCCESS (robustness)
+Neural network,"{'alpha': 1.0, 'hidden_layer_sizes': (32, 16)}",0.6880469277755227,0.06216770949525304,False,Y_SUCCESS (robustness)
+Neural network,"{'alpha': 10.0, 'hidden_layer_sizes': (16,)}",0.7612303166427401,0.052294592860702004,False,Y_SUCCESS (robustness)
+Neural network,"{'alpha': 10.0, 'hidden_layer_sizes': (32, 16)}",0.7553908735526769,0.05041461671437058,False,Y_SUCCESS (robustness)
+Neural network,"{'alpha': 30.0, 'hidden_layer_sizes': (16,)}",0.731556673832255,0.047774715227087296,False,Y_SUCCESS (robustness)
+Neural network,"{'alpha': 30.0, 'hidden_layer_sizes': (32, 16)}",0.7002623397976819,0.032043549417518816,False,Y_SUCCESS (robustness)
