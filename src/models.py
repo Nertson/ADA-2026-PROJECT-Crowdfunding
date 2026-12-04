@@ -27,7 +27,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
-from src.features import CATEGORICAL_FEATURES, NUMERIC_FEATURES, REFERENCE_END
+from src.features import CATEGORICAL_FEATURES, MODEL_NUMERIC_FEATURES, REFERENCE_END
 
 SEED = 0
 # Train on campaigns whose initial Form C was filed before this date, test on the rest.
@@ -46,7 +46,7 @@ FIN_RATIOS = ["LOG_REVENUE", "REVENUE_GROWTH", "LOG_ASSETS", "SLOG_NET_INCOME", 
               "DEBT_TO_ASSETS", "CASH_TO_ASSETS", "LOG_EMPLOYEES", "AGE_YEARS"]
 
 
-def check_no_leak(num: list[str] = NUMERIC_FEATURES, cat: list[str] = CATEGORICAL_FEATURES) -> None:
+def check_no_leak(num: list[str] = MODEL_NUMERIC_FEATURES, cat: list[str] = CATEGORICAL_FEATURES) -> None:
     """Fail loudly if a post-launch column slipped into the model inputs."""
     bad = set(num + cat) & set(POST_LAUNCH)
     if bad:
@@ -75,7 +75,7 @@ def label_known_before(df: pd.DataFrame, cutoff: pd.Timestamp = SPLIT_DATE,
     return end < cutoff
 
 
-def make_preprocessor(num: list[str] = NUMERIC_FEATURES,
+def make_preprocessor(num: list[str] = MODEL_NUMERIC_FEATURES,
                       cat: list[str] = CATEGORICAL_FEATURES) -> ColumnTransformer:
     """Median imputation + missing-value indicators + scaling for numbers; one-hot for categories.
 
@@ -95,14 +95,17 @@ def model_specs(seed: int = SEED) -> dict[str, tuple[object, dict]]:
     ranking metrics (ROC-AUC, average precision) do not need it. The network does not
     use its built-in early stopping, which monitors accuracy on a held-out slice: with
     8 % positives it stops as soon as it predicts "no Form D" for everyone. It trains
-    until the training loss stops improving (at most 1,000 epochs), and its grid
+    until the training loss stops improving (at most 2,000 epochs), and its grid
     contains strong L2 penalties (``alpha``) to prevent over-fitting instead.
 
     Grids were widened after a first run so that the chosen values sit inside them.
     A choice still on an edge is reported in 05_models rather than chased further:
     the strongest penalty winning for the success target means the inputs carry
     little signal there, which is itself a result.
-    ``n_neighbors`` stops at 500, below the size of the smallest training fold.
+    kNN uses Euclidean distance on standardised and one-hot inputs, which suits mixed
+    tabular data poorly; it is kept as a course method and a weak reference. Its
+    ``n_neighbors`` stops at 500, about half the smallest training fold (989 rows
+    for the Form D target); it is not used in the smaller robustness samples.
     """
     return {
         "Logistic": (LogisticRegression(class_weight="balanced", max_iter=5000),
@@ -117,13 +120,13 @@ def model_specs(seed: int = SEED) -> dict[str, tuple[object, dict]]:
             {"learning_rate": [0.03, 0.1], "max_leaf_nodes": [2, 4, 7, 31, 63], "min_samples_leaf": [50]}),
         "kNN": (KNeighborsClassifier(),
                 {"n_neighbors": [25, 100, 300, 500], "weights": ["uniform", "distance"]}),
-        "Neural network": (MLPClassifier(max_iter=1000, random_state=seed),
+        "Neural network": (MLPClassifier(max_iter=2000, random_state=seed),
                            {"hidden_layer_sizes": [(16,), (32, 16)],
                             "alpha": [0.3, 1.0, 10.0, 30.0, 100.0]}),
     }
 
 
-def fit_models(train: pd.DataFrame, target: str, num: list[str] = NUMERIC_FEATURES,
+def fit_models(train: pd.DataFrame, target: str, num: list[str] = MODEL_NUMERIC_FEATURES,
                cat: list[str] = CATEGORICAL_FEATURES, seed: int = SEED,
                n_splits: int = CV_SPLITS, names: list[str] | None = None,
                ) -> tuple[dict[str, Pipeline], pd.DataFrame]:

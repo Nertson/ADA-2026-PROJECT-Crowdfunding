@@ -12,35 +12,51 @@ import re
 import numpy as np
 import pandas as pd
 
-_NUM = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?"
+# A number: thousands separated by dots ("1.234.567"), by commas, sometimes with a
+# space after the comma ("$104, 973"), or plain digits with optional decimals.
+_NUM = r"\d{1,3}(?:\.\d{3}){2,}(?!\d)|\d{1,3}(?:,\d{3}|, \d{3}(?!\d))+(?:\.\d+)?|\d+(?:\.\d+)?"
+# Dots as thousands separators (European notation: "$102.100", "$313.038"): every
+# group after the first has exactly three digits. Read as thousands only when no
+# multiplier follows, because "$2.125 million" is a decimal.
+_DOT_THOUSANDS = re.compile(r"\d{1,3}(?:\.\d{3})+")
 _MONEY = re.compile(
     rf"(?P<dollar>\$|USD\s?)?\s?(?<![A-Za-z\d.,])(?P<num>{_NUM})\s?(?P<mult>million|mm|m\b|k\b|thousand)?",
     flags=re.I,
 )
-_PCT = re.compile(rf"(?P<num>{_NUM})\s?%")
+_PCT = re.compile(rf"(?P<num>{_NUM})\s?(?:%|percent\b|per cent\b)", re.I)
 _MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
 # A number followed by one of these words is a count or a unit price, not the amount raised.
 _NOT_MONEY_AFTER = re.compile(
-    r"^\s*(?:number of\s+)?(?:securit|share|unit|note|investor|token|day|per\b|each\b|%)", re.I)
+    r"^\s*(?:number of\s+)?(?:securit|share|unit|note|investor|token|day|per\b|each\b|%|percent)", re.I)
 
 # Statements of outcome without a number. Failure patterns are checked first,
-# because "unsuccessfully" contains "successfully".
+# because "unsuccessfully" contains "successfully" and "failed to reach its target"
+# contains "reach its target". "unsuc+es+" also catches the misspellings
+# "unsuccesfully" and "unsucessfully".
 _FAIL = re.compile(
-    r"unsuccess|not (?:been )?(?:met|reach|achiev|successful)|did not|didn't|failed|fail to"
+    r"unsuc+es+|not (?:been )?(?:met|reach|achiev|successful)|did not|didn't|failed|fail to"
     r"|not able to (?:meet|reach)|cancel|terminat|refund|returned to (?:the )?investors"
     r"|be(?:ing)? returned|no (?:funds|investments) (?:were )?raised",
     re.I)
 _SUCCESS = re.compile(
     r"(?:reached|met|achieved|exceeded|surpassed|hit|reach|raised) (?:its |the |our )?(?:minimum|target|maximum|goal)"
     r"|(?:target|minimum|goal)(?: offering)?(?: amount)? (?:was |has been )?(?:met|reached|achieved|exceeded)"
-    r"|closed successfully|successfully (?:closed|completed|funded|reach)",
+    r"|(?:target|minimum|goal)[^.]{0,40}?(?:has|have)(?: both)? been (?:met|reached|achieved|exceeded)"
+    r"|closed successfully|successfully (?:closed|completed|funded|reach)|fully funded",
     re.I)
 _MULT = {"million": 1e6, "mm": 1e6, "m": 1e6, "k": 1e3, "thousand": 1e3}
 
 
+# Numeric dates with three parts: "11/07/2024", "04-12-2023", "08.15.2025", "8-29-25".
+_DATE = re.compile(r"(?<![\d.,])\d{1,4}[./-]\d{1,2}[./-]\d{2,4}(?!\d)")
+
+
 def _is_date_part(text: str, start: int, end: int) -> bool:
-    before, after = text[max(0, start - 12):start], text[end:end + 1]
-    if after == "/" or before.endswith("/") or before.endswith("-"):
+    """True when the number at text[start:end] belongs to a date (or a label like "COVID-19")."""
+    if any(m.start() <= start < m.end() for m in _DATE.finditer(text)):
+        return True
+    before, after = text[max(0, start - 12):start], text[end:end + 2]
+    if (after[:1] == "/" and after[1:].isdigit()) or before.endswith("/") or before.endswith("-"):
         return True
     if re.search(rf"{_MONTHS}\s*$", before, flags=re.I):  # "April 24"
         return True
@@ -63,7 +79,10 @@ def parse_amount(text: str | float) -> float:
             continue
         if _NOT_MONEY_AFTER.match(text[m.end():]):
             continue
-        value = float(m["num"].replace(",", ""))
+        num = m["num"].replace(" ", "")
+        if not m["mult"] and _DOT_THOUSANDS.fullmatch(num):
+            num = num.replace(".", "")
+        value = float(num.replace(",", ""))
         if m["mult"]:
             value *= _MULT[m["mult"].lower()]
         if m["dollar"]:
@@ -81,7 +100,7 @@ def parse_percent(text: str | float) -> float:
     """
     if not isinstance(text, str):
         return np.nan
-    found = [float(m["num"].replace(",", "")) for m in _PCT.finditer(text)]
+    found = [float(m["num"].replace(" ", "").replace(",", "")) for m in _PCT.finditer(text)]
     return max(found) if found else np.nan
 
 
@@ -133,7 +152,8 @@ def build_offerings(sub: pd.DataFrame, dis: pd.DataFrame, iss: pd.DataFrame) -> 
     latest C or C/A. ``Y_SUCCESS`` is 1 if any C-U reports the target reached;
     0 if the last *final* C-U (filed on/after the deadline, or stating $0 or a
     failure in words) reports less, or if the Form C was withdrawn (C-W);
-    NaN otherwise. ``Y_SOURCE`` says which.
+    NaN otherwise. ``Y_SOURCE`` says which. ``CU_CONFLICT`` flags offerings with both
+    a success C-U and a later final C-U reporting failure (labelled success).
 
     Implausible terms are flagged, not dropped (dropping is a cleaning
     decision): ``TARGET_SUSPECT`` (target below MIN_TARGET or missing) and
@@ -172,6 +192,9 @@ def build_offerings(sub: pd.DataFrame, dis: pd.DataFrame, iss: pd.DataFrame) -> 
     last_final = cu[cu.FINAL].dropna(subset=["SUCCESS_CU"]).groupby("FILE_NUMBER").SUCCESS_CU.last()
     last_final = last_final.reindex(off.index)
     off["AMOUNT_RAISED"] = cu.dropna(subset=["AMOUNT_STATED"]).groupby("FILE_NUMBER").AMOUNT_STATED.last()
+    # A success C-U followed by a final C-U reporting failure: labelled success by the
+    # rule order below (the target was reached at some point), flagged for transparency.
+    off["CU_CONFLICT"] = (any_success == 1) & (last_final == 0)
 
     off["Y_SUCCESS"] = np.nan
     off["Y_SOURCE"] = pd.Series(pd.NA, index=off.index, dtype="string")

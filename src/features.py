@@ -63,8 +63,9 @@ FIN_COLS = {  # short name -> DISCLOSURE column (most recent fiscal year unless 
     "NET_INCOME_PRIOR": "NETINCOMEPRIORFISCALYEAR", "EMPLOYEES": "CURRENTEMPLOYEES",
 }
 
-# Model inputs. Everything else in the output table (targets, sample flags,
-# post-launch information such as FD_DURING or N_CU) must not be used as a feature.
+# Candidate inputs, all known at the Form C. Everything else in the output table
+# (targets, sample flags, post-launch information such as FD_DURING or N_CU) must
+# not be used as a feature.
 NUMERIC_FEATURES = [
     "LOG_TARGET_REAL", "LOG_MAX_REAL", "LOG_MAX_TO_TARGET", "DURATION_DAYS", "FEE_PCT",
     "LOG_REVENUE", "REVENUE_GROWTH", "ZERO_REVENUE", "LOG_ASSETS", "SLOG_NET_INCOME",
@@ -74,6 +75,13 @@ NUMERIC_FEATURES = [
     "NASDAQ_RET12", "VIX", "FEDFUNDS", "UMCSENT", "BUSAPP_YOY",
 ]
 CATEGORICAL_FEATURES = ["LEGAL_FORM", "SECURITY", "PLATFORM", "STATE"]
+
+# Calendar variables: regulatory periods and market/macro conditions. With a time
+# split they cannot be told apart from the period itself (CAP_5M equals 1 for every
+# test campaign; consumer sentiment and the Fed funds rate leave the training range),
+# so the main models leave them out and a robustness check adds them back.
+PERIOD_FEATURES = ["COVID_RULES", "CAP_5M", "NASDAQ_RET12", "VIX", "FEDFUNDS", "UMCSENT", "BUSAPP_YOY"]
+MODEL_NUMERIC_FEATURES = [c for c in NUMERIC_FEATURES if c not in PERIOD_FEATURES]
 
 
 # --- Small helpers -----------------------------------------------------------

@@ -1,0 +1,3 @@
+model,training campaigns,training months,training events,test concordance (all test campaigns),mean 24-month probability (complete windows),observed 24-month rate,C
+"Duration model, real-time",3795,78454,347,0.7719846564338871,0.1165218413285829,0.06668582926128198,0.01
+"Duration model, full follow-up",4943,164731,542,0.7803596302393314,0.09671163376234897,0.06668582926128198,0.01
