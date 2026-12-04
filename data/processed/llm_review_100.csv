@@ -1,0 +1,101 @@
+FILE_NUMBER,REVIEW_SUCCESS,REVIEW_AMOUNT,EVIDENCE,CONFIDENCE
+020-28244,0,,"C-W 2021-07-01 withdrawal; no progress update or evidence of funds raised",high
+020-35625,1,25487,"C-U 2025-06-03: 'Total Amount Raised $25,487.00' >= target $25,000",high
+020-25440,1,12690,"C-U 2019-11-18: 'issuer closed on $12,690' >= target $10,000",high
+020-24754,1,63055,"C-U 2018-12-21: '$63,055 in investments' (still processing) >= target $25,000",high
+020-37271,0,,"C-W 2026-07-23 withdrawal; no evidence of funds raised",high
+020-24936,0,,"C-W 2019-04-08 withdrawal after deadline; no evidence of funds raised",high
+020-23928,1,13350,"C-U 2018-05-14: 'Issuer raised an estimated $13,350' >= target $10,000",high
+020-33233,1,34500,"C-U 2024-01-25: 'closed on $34,500... actual amount may be lower' vs target $30,000",medium
+020-23336,1,629810,"C-U 2018-05-25: '$629,810.00 in investments' >= target $100,100",high
+020-26565,1,224532,"C-U 2021-01-11 adjustment: 'closed on $224,532' >= target $9,996.75",high
+020-33291,1,985234.26,"C-U 2024-08-16: 'Final amount raised: $985,234.26 (including ancillary fees)' >= target $9,999.99",high
+020-32108,1,744155.19,"C-U 2023-10-23: 'closed on $744,155.19' >= target $14,997.66",high
+020-25989,1,109354,"C-U 2020-03-25: '$109,354 in investments' >= target $50,000",high
+020-33261,1,,"C-U 2024-03-27 (before deadline): '50% and 100% of Target Reached'; no final amount",medium
+020-32291,0,,"C-W 2023-05-12 withdrawal; no evidence of funds raised",high
+020-23944,1,300000,"C-U 2018-04-06: 'raised approximately $300,000' >= target $50,000",high
+020-23737,1,550000,"C-U 2018-03-07: 'Issuer raised $550,000' (may be lower) >= target $250,000",high
+020-30136,1,21103,"C-U 2023-09-01: 'estimated gross proceeds of $21,103' >= target $10,000.08",high
+020-29441,0,,"C-W 2022-04-01 withdrawal after deadline; no evidence of funds raised",high
+020-26297,1,273180,"C-U 2021-01-04: 'closed successfully... commitments of $273,180' >= target $107,000",high
+020-27753,1,90040,"C-U 2021-08-10: 'closed successfully... commitments of 90,040.00' >= target $25,000",high
+020-29614,1,36600,"C-U 2022-04-04: 'closed on $36,600... actual amount may be lower' vs target $30,000",medium
+020-29444,1,150000,"C-U 2022-03-25: 'closed on $150,000' (may be lower) >= target $100,000",high
+020-32470,1,1184140,"C-U 2024-03-14: 'final number is $1,184,140' (C-U-W same day; prior C-U $1,184,390) >= target $50,000",high
+020-31791,0,,"C-W 2023-04-25 withdrawal after deadline; no evidence of funds raised",high
+020-27659,1,90000,"C-U 2021-05-06: 'closed on $90,000... actual amount may be lower' vs target $75,000",medium
+020-26975,1,552432.28,"C-U 2022-01-03: 'closed on $552,432.28' >= target $9,999",high
+020-28298,1,58475,"C-U 2021-10-22: 'accepted oversubscription... $58,475 in SAFE' >= target $25,000",high
+020-34638,1,49999.49,"C-U 2024-11-04: 'Total Amount Raised $49,999.49' >= target $45,000",high
+020-33072,1,818730.25,"C-U 2024-02-14: 'closed on $818,730.25' >= target $15,000.30",high
+020-28142,0,,"C-W 2021-08-02 withdrawal after deadline; no evidence of funds raised",high
+020-33183,1,133078.18,"C-U 2024-02-21: 'closed successfully... commitments of $133,078.18' >= target $50,000",high
+020-29051,0,,"C-W filed same day as Form C 2021-10-26; no evidence of funds raised; later C-ARs conflict but are not evidence",low
+020-31961,1,249440,"C-U 2023-12-22: 'estimated gross proceeds of $249,440' >= target $10,000",high
+020-32738,1,28200,"C-U 2023-10-17: 'Total raised $28,200' >= target $25,000",high
+020-23752,1,36600,"C-U 2018-02-13: 'amount closed on is $36,600' >= target $10,000",high
+020-34343,1,1234236,"C-U 2025-04-02: 'The final number is $1,234,236.00' >= target $50,000",high
+020-27310,0,,"C-W 2021-01-29 withdrawal; no evidence of funds raised",high
+020-26533,1,148590,"C-U 2021-12-13: 'final number is $148,590.00' >= target $50,050",high
+020-32791,1,145260.30,"C-U 2023-12-13: 'closed on $145,260.3' >= target $15,000",high
+020-35698,1,1490610,"C-U 2025-06-05: 'estimated gross proceeds of $1,490,610' >= target $10,000",high
+020-36130,1,836290,"C-U 2025-09-15: 'final number is $836,290 of securities sold' >= target $250,000",high
+020-37216,0,,"C-W 2026-08-04 withdrawal; no evidence of funds raised",high
+020-32641,1,299420,"C-U 2024-08-30: 'closed on $299,420' >= target $150,000",high
+020-23204,1,195112,"C-U 2017-05-02: '97,556 shares for an amount of $195,112' >= target $50,000",high
+020-36249,1,59990,"C-U 2025-11-13: 'Total Amount Raised: 59,990.00' >= target $25,000",high
+020-34038,1,113161.77,"C-U 2024-08-13: 'closed on $113,161.77' >= target $15,000",high
+020-23160,1,375983.30,"C-U 2017-08-31: '$375,983.30 is our best estimate' >= target $100,000",high
+020-34341,1,73601,"C-U 2024-10-23: 'closed successfully... commitments of $73,601' >= target $50,000",high
+020-32062,0,,"C-W 2023-09-14 withdrawal; no evidence of funds raised",high
+020-37253,1,49942.41,"C-U 2026-09-10: 'Offering closed successfully at $49,942.41' >= target $25,000",high
+020-33976,0,,"C-W 2024-05-15 withdrawal; no evidence of funds raised",high
+020-27407,1,164570,"C-U 2021-08-31: 'closed on $164,570' >= target $10,000",high
+020-23921,0,,"C-W 2018-03-12 withdrawal; no evidence of funds raised",high
+020-31957,1,40957.29,"C-U 2023-05-02: 'closed on $40,957.29' >= target $14,999.94",high
+020-33441,1,,"C-U 2024-04-02: 'reached its Maximum Offering Amount'; amount not stated",high
+020-36789,1,22845,"C-U 2026-04-22: 'Total Raised: 22,845.00' >= target $20,000",high
+020-28580,,,"Only C-U 2021-08-16 describes a 'previous CF offering' ($618,041); nothing on this offering's outcome; C-ARs alone insufficient",low
+020-30970,1,121400,"C-U 2022-12-29: 'closed on $121,400' >= target $10,000",high
+020-27843,1,244500,"C-U 2021-11-08: 'closed on $244,500 of debt notes' >= target $50,000",high
+020-26338,1,958891,"C-U 2020-08-17: 'closed successfully... commitments of $958,891' >= target $25,000",high
+020-27987,1,373283,"C-U 2021-10-04: 'closed successfully... commitments of $373,283.00' >= target $25,000",high
+020-33716,1,183632,"C-U 2024-05-03: 'closed successfully... commitments of $183,632' >= target $50,000",high
+020-23919,1,725000,"C-U 2018-03-29: 'raised approximately $725,000' >= target $25,000",high
+020-30513,1,47600,"C-U 2023-02-15: 'closed successfully... commitments of $47,600' >= target $25,000",high
+020-29362,1,250000,"C-U 2022-03-16: 'closed on $250,000' (may be lower) >= target $100,000",high
+020-29639,1,27200,"C-U 2022-04-22: 'closed on $27,200' (may be lower) >= target $10,000",high
+020-28598,1,1015137,"C-U 2022-05-05: 'final number is $1,015,137.00' >= target $50,004.16",high
+020-26519,1,1861109.23,"C-U 2021-07-27: 'closed successfully... commitments of $1,861,109.23' >= target $25,000",high
+020-29144,1,4989844,"Last C-U 2022-11-15: 'gross proceeds of $4,989,844' (C-U-W same day; earlier C-U $220,466); both >= target $10,012.20",medium
+020-26113,1,26372.50,"C-U 2021-01-11: 'closed on $26,372.50' >= target $10,000",high
+020-24115,1,106983,"C-U 2018-05-23: 'Issuer raised an estimated $106,983' >= target $10,000.31",high
+020-34510,0,0,"C-U 2024-11-08: 'closed on $0.00 and 0 number of securities'",high
+020-26735,1,334989,"C-U 2020-11-02: 'closed successfully... commitments of $334,989' >= target $25,000",high
+020-26400,1,4152088,"C-U 2023-10-03: 'final number is $4,152,088' >= target $100,000",high
+020-31337,0,,"C-U 2023-04-18: 'OFFERING MINIMUM WAS NOT MET; FUNDS TO BE RETURNED'",high
+020-36088,1,542231.94,"C-U 2026-01-09: 'closed on $542,231.94' >= target $19,999.80",high
+020-33600,0,,"C-W 2024-05-07 withdrawal; no evidence of funds raised",high
+020-32494,1,65900,"C-U 2023-09-01: 'closed on $65,900' (may be lower) >= target $25,000",high
+020-23688,1,111455,"C-U 2017-12-28: 'raised approximately $111,455' >= target $50,000",high
+020-35841,1,139913,"C-U 2025-12-11: 'closed on $139,913' >= target $20,000",high
+020-32882,1,2423500,"C-U 2024-04-08: 'proceeds amounted to $2,423,500' >= target $1,000,000",high
+020-24422,1,902952,"Last C-U 2020-03-16: 'gross proceeds of $902,952' >= target $10,000.80",high
+020-35442,0,0,"C-U 2025-04-07 (before deadline): 'raised $0 and closed on no securities'",medium
+020-25480,1,415576,"C-U 2022-10-11 adjustment: 'closed on $4215,576' (malformed; ~$415,576 per 52,290 securities) >= target $10,000",high
+020-29007,1,158226.93,"C-U 2022-04-22: 'closed on $158,226.93' >= target $9,999",high
+020-25130,0,,"C-W 2019-05-01 withdrawal after deadline; no evidence of funds raised",high
+020-33223,1,35000,"C-U 2023-12-19: 'Total raised $35,000' >= target $20,000",high
+020-36680,1,134975,"C-U 2026-05-01: 'raised aggregate gross proceeds of $134,975' >= target $10,000",high
+020-26277,1,40863,"C-U 2020-06-16: 'Total amount raised $40,863' >= target $20,000",high
+020-29861,0,0,"C-U 2022-06-16: 'closed on $0 and 0 number of securities'",high
+020-32545,1,21650,"C-U 2023-08-25: 'Total raised $21,650.00' >= target $15,000",high
+020-25881,1,54500,"C-U 2020-07-28: 'closed on $54,500' (may be lower) >= target $25,000",high
+020-32263,0,,"C-W 2023-05-24 withdrawal; no evidence of funds raised",high
+020-25214,1,36110,"C-U 2019-06-06: 'successfully closed... $36,110.00 raised' >= target $25,000",high
+020-25617,1,88725,"Last C-U 2022-10-07: '$88,725 in Convertible Promissory Notes' >= target $10,000",high
+020-32091,1,44325,"C-U 2023-05-24: 'Total raised $44,325.00' >= target $25,000",high
+020-34202,0,0,"C-U 2024-11-21: 'closed on $0.00 and 0 number of securities'",high
+020-29844,0,62900,"C-U 2022-07-28: 'closed on $62,900' < target $100,000",high
+020-25182,1,83000,"C-U 2019-04-10: 'raised approximately $83,000' >= target $25,000",high

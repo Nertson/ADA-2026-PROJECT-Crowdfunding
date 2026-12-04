@@ -28,7 +28,8 @@ target (secondary)?
 | `notebooks/05_models.ipynb` | Logistic regression, decision tree, random forest, gradient boosting, k-nearest neighbours and neural network for the Form D target (main) and success (secondary), trained on 2016–2021 and tested on 2022 onwards; robustness checks and calibration; a duration model of the time to the first Form D; PCA, k-means and a Gaussian mixture on financial ratios. Saves metrics, robustness, test predictions, importances, coefficients and clusters as CSV in `data/processed/` |
 | `notebooks/06_extended.ipynb` | Pre-registered extension (`reports/preregistration.md`): new variable groups judged in cross-validation, one test evaluation, three new targets (Form D ≥ \$1M, Form D found by name, institutional capital beyond Form D), amounts raised |
 | `data/processed/` | Derived files: `*.parquet` are rebuilt, not committed; `model_*.csv`, `pca_*.csv`, `kmeans_scan.csv`, `cluster_*.csv`, `gmm_*.csv`, `survival_*.csv`, `extended_*.csv` are the model results read by the figures notebook; `manual_check_sample.csv` (50 sampled offerings), `edgar_evidence.txt` and `llm_review.csv` (blind review, see below) and `manual_check_100.csv` (human check, filled by hand) are committed |
-| `reports/llm_review_prompt.md` | Prompt and settings of the blind LLM review |
+| `reports/llm_review_prompt.md` | Prompt and settings of the blind LLM review (sample of 50) |
+| `reports/llm_review_100_prompt.md` | Steps and prompt of the second blind LLM review, on the proportional sample of 100 also checked by hand |
 | `reports/preregistration.md` | Variables, targets and decision rules of the extension, committed before they were computed |
 | `paper/` | Paper (SIAM style) |
 

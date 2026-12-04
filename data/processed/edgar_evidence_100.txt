@@ -1,0 +1,414 @@
+=== FILE_NUMBER 020-28244 | CIK 0001867930 | Form C 2021-06-16 | DEADLINE 2021-08-16 | TARGET $25,000.00
+filings with this file number: C 2021-06-16; C-W 2021-07-01
+  C-W 2021-07-01: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-35625 | CIK 0001978309 | Form C 2025-03-04 | DEADLINE 2025-05-08 | TARGET $25,000.00
+filings with this file number: C 2025-03-04; C/A 2025-03-21; C/A 2025-03-25; C/A 2025-04-25; C-U 2025-06-03
+  C-U 2025-06-03: progress update text = Total Amount Raised $25,487.00
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-25440 | CIK 0001750352 | Form C 2019-06-17 | DEADLINE 2019-11-15 | TARGET $10,000.00
+filings with this file number: C 2019-06-17; C/A 2019-08-01; C/A 2019-09-13; C-U 2019-11-18; C-AR 2020-04-29; C-AR 2021-04-29; C-AR/A 2021-07-26; C-TR 2022-08-30
+  C-U 2019-11-18: progress update text = At the close of the offering, the issuer closed on $12,690 and 1,276 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2021-07-26', '2021-04-29', '2020-04-29']
+=== FILE_NUMBER 020-24754 | CIK 0001746271 | Form C 2018-10-03 | DEADLINE 2018-12-17 | TARGET $25,000.00
+filings with this file number: C 2018-10-03; C/A 2018-10-04; C/A 2018-11-16; C/A 2018-11-16; C/A 2018-12-06; C-U 2018-12-21; C-AR 2019-05-01; C-AR 2020-08-24; C-TR 2023-04-28; C-AR 2023-04-28
+  C-U 2018-12-21: progress update text = $63,055 in investments. Payments are still being processed; final number is yet to be determined.
+  annual reports (C-AR) by this issuer after the deadline: ['2023-04-28', '2020-08-24', '2019-05-01']
+=== FILE_NUMBER 020-37271 | CIK 0002008780 | Form C 2026-07-16 | DEADLINE 2027-04-30 | TARGET $247,500.00
+filings with this file number: C 2026-07-16; C-W 2026-07-23
+  C-W 2026-07-23: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-24936 | CIK 0001617350 | Form C 2018-11-23 | DEADLINE 2019-03-31 | TARGET $50,000.00
+filings with this file number: C 2018-11-23; C/A 2019-02-11; C/A 2019-02-12; C-W 2019-04-08
+  C-W 2019-04-08: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-23928 | CIK 0001726677 | Form C 2018-01-22 | DEADLINE 2018-05-08 | TARGET $10,000.00
+filings with this file number: C 2018-01-22; C/A 2018-04-19; C-U 2018-05-14
+  C-U 2018-05-14: progress update text = End of offering. Issuer raised an estimated $13,350.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-33233 | CIK 0002001035 | Form C 2023-11-16 | DEADLINE 2024-01-19 | TARGET $30,000.00
+filings with this file number: C/A 2023-11-16; C 2023-11-16; C-U 2024-01-25
+  C-U 2024-01-25: progress update text = At the close of the offering, the issuer closed on $34,500. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-23336 | CIK 0001673998 | Form C 2017-04-28 | DEADLINE 2018-04-30 | TARGET $100,100.00
+filings with this file number: C 2017-04-28; C/A 2017-12-21; C/A 2018-05-01; C-U 2018-05-25
+  C-U 2018-05-25: progress update text = $629,810.00 in investments. Payments are still being processed; final number is yet to be determined.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-26565 | CIK 0001698872 | Form C 2020-06-26 | DEADLINE 2020-11-23 | TARGET $9,996.75
+filings with this file number: C 2020-06-26; C/A 2020-09-21; C/A 2020-11-12; C-U 2020-11-30; C-U 2021-01-11
+  C-U 2020-11-30: progress update text = At the close of the offering, the issuer closed on $234,036 and 37181 shares of common stock.
+  C-U 2021-01-11: progress update text = Adjustment to the initial Form C-U filing of 11-30-20. At the close of the offering, the issuer closed on $224,532 and 35767 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2024-04-30', '2023-05-04', '2022-06-09', '2021-04-30']
+=== FILE_NUMBER 020-33291 | CIK 0001810055 | Form C 2023-11-29 | DEADLINE 2024-03-31 | TARGET $9,999.99
+filings with this file number: C 2023-11-29; C/A 2023-12-12; C/A 2023-12-21; C-U 2024-08-16
+  C-U 2024-08-16: progress update text = Final amount raised: $985,234.26 (including ancillary fees).
+  annual reports (C-AR) by this issuer after the deadline: ['2026-07-23', '2026-07-23', '2024-08-20']
+=== FILE_NUMBER 020-32108 | CIK 0001971763 | Form C 2023-04-03 | DEADLINE 2023-10-16 | TARGET $14,997.66
+filings with this file number: C 2023-04-03; C/A 2023-04-11; C-AR 2023-04-18; C/A 2023-06-22; C/A 2023-07-19; C/A 2023-08-31; C-U 2023-10-23; C-AR 2024-05-09; C-AR 2026-05-01
+  C-U 2023-10-23: progress update text = At the close of the offering, the issuer closed on $744,155.19 and 121,186 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-05-01', '2024-05-09']
+=== FILE_NUMBER 020-25989 | CIK 0001791223 | Form C 2019-12-31 | DEADLINE 2020-02-03 | TARGET $50,000.00
+filings with this file number: C 2019-12-31; C/A 2020-02-03; C-U 2020-03-25; C-AR 2020-05-01; C-AR 2021-05-03; C-AR/A 2021-12-02; C-AR 2022-05-05
+  C-U 2020-03-25: progress update text = $109,354 in investments. Payments still processing; final number not yet determined.
+  annual reports (C-AR) by this issuer after the deadline: ['2022-05-05', '2021-12-02', '2021-05-03', '2020-05-01']
+=== FILE_NUMBER 020-33261 | CIK 0002000727 | Form C 2023-11-20 | DEADLINE 2024-04-03 | TARGET $10,000.00
+filings with this file number: C 2023-11-20; C/A 2024-03-27; C-U 2024-03-27; C-AR 2025-05-01
+  C-U 2024-03-27: progress update text = 50% and 100% of Target Reached
+  annual reports (C-AR) by this issuer after the deadline: ['2025-05-01']
+=== FILE_NUMBER 020-32291 | CIK 0001967783 | Form C 2023-05-11 | DEADLINE 2024-04-29 | TARGET $50,000.00
+filings with this file number: C 2023-05-11; C-W 2023-05-12
+  C-W 2023-05-12: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-23944 | CIK 0001660945 | Form C 2018-01-26 | DEADLINE 2018-04-01 | TARGET $50,000.00
+filings with this file number: C 2018-01-26; C-U 2018-04-06; C-AR 2019-05-01; C-TR 2019-09-25
+  C-U 2018-04-06: progress update text = As of the conclusion of the offering period, Everytable, PBC had raised approximately $300,000, although final accounting of the amount raised is not complete as of the due date for this filing.
+  annual reports (C-AR) by this issuer after the deadline: ['2019-05-01']
+=== FILE_NUMBER 020-23737 | CIK 0001705975 | Form C 2017-11-06 | DEADLINE 2018-02-28 | TARGET $250,000.00
+filings with this file number: C 2017-11-06; C-U 2018-03-07; C-AR 2018-04-27; C-AR 2019-05-01; C-AR 2020-04-30; C-TR 2020-05-05
+  C-U 2018-03-07: progress update text = Issuer raised $550,000. The actual processing time to confirm the commitments may take longer than the filing deadline, and the total amount is our best estimate at this time. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: ['2020-04-30', '2019-05-01', '2018-04-27']
+=== FILE_NUMBER 020-30136 | CIK 0001927470 | Form C 2022-05-09 | DEADLINE 2023-06-30 | TARGET $10,000.08
+filings with this file number: C 2022-05-09; C/A 2022-07-05; C/A 2022-09-12; C/A 2022-10-21; C/A 2022-11-15; C/A 2023-01-12; C/A 2023-03-06; C/A 2023-04-28; C/A 2023-05-26; C-U 2023-09-01
+  C-U 2023-09-01: progress update text = End of offering. Issuer closed its offering with estimated gross proceeds of $21,103. The foregoing is in regard only to the amount raised under the Section 4(a)(6) exemption.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-29441 | CIK 0001901398 | Form C 2021-12-27 | DEADLINE 2022-03-25 | TARGET $50,000.00
+filings with this file number: C 2021-12-27; C-W 2022-04-01
+  C-W 2022-04-01: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-26297 | CIK 0001595734 | Form C 2020-04-06 | DEADLINE 2020-12-31 | TARGET $107,000.00
+filings with this file number: C 2020-04-06; C/A 2020-04-30; C/A 2020-05-01; C-U 2021-01-04
+  C-U 2021-01-04: progress update text = The Offering closed successfully on January 1, 2021, having received investment commitments of $273,180, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-27753 | CIK 0001716822 | Form C 2021-03-08 | DEADLINE 2021-08-05 | TARGET $25,000.00
+filings with this file number: C 2021-03-08; C/A 2021-03-19; C/A 2021-03-25; C/A 2021-07-19; C-U 2021-08-10
+  C-U 2021-08-10: progress update text = The Offering closed successfully on 8/06/2021, having received investment commitments of 90,040.00, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-29614 | CIK 0001846427 | Form C 2022-02-01 | DEADLINE 2022-04-01 | TARGET $30,000.00
+filings with this file number: C 2022-02-01; C-U 2022-04-04
+  C-U 2022-04-04: progress update text = At the close of the offering, the issuer closed on $36,600. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-29444 | CIK 0001899662 | Form C 2021-12-27 | DEADLINE 2022-03-18 | TARGET $100,000.00
+filings with this file number: C 2021-12-27; C-U 2022-03-25
+  C-U 2022-03-25: progress update text = At the close of the offering, the issuer closed on $150,000. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-32470 | CIK 0001980745 | Form C 2023-06-13 | DEADLINE 2024-04-29 | TARGET $50,000.00
+filings with this file number: C 2023-06-13; C/A 2023-08-25; C/A 2023-10-13; C-U 2024-01-04; C-U 2024-03-14; C-U-W 2024-03-14; C-AR 2024-04-26
+  C-U 2024-01-04: progress update text = The final number is $1,184,390.00 in investments.
+  C-U 2024-03-14: progress update text = The final number is $1,184,140 in investments.
+  C-U-W 2024-03-14: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-31791 | CIK 0001959465 | Form C 2023-02-13 | DEADLINE 2023-04-14 | TARGET $9,999.84
+filings with this file number: C 2023-02-13; C-W 2023-04-25
+  C-W 2023-04-25: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-27659 | CIK 0001845587 | Form C 2021-02-19 | DEADLINE 2021-05-05 | TARGET $75,000.00
+filings with this file number: C 2021-02-19; C-U 2021-05-06
+  C-U 2021-05-06: progress update text = At the close of the offering, the issuer closed on $90,000. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-26975 | CIK 0001821125 | Form C 2020-09-29 | DEADLINE 2021-12-28 | TARGET $9,999.00
+filings with this file number: C 2020-09-29; C/A 2020-12-23; C/A 2021-03-29; C-AR 2021-04-30; C/A 2021-06-28; C/A 2021-09-28; C-U 2022-01-03; C-AR 2024-04-19; C-AR 2025-04-16; C-TR 2025-04-21
+  C-U 2022-01-03: progress update text = At the close of the offering, the issuer closed on $552,432.28 and 287067.00 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-04-16', '2024-04-19']
+=== FILE_NUMBER 020-28298 | CIK 0001848794 | Form C 2021-06-25 | DEADLINE 2021-10-15 | TARGET $25,000.00
+filings with this file number: C 2021-06-25; C/A 2021-06-29; C-U 2021-10-22; C-AR 2022-06-23; C-AR 2023-04-06; C-TR 2024-04-12; C-AR 2024-04-12
+  C-U 2021-10-22: progress update text = Issuer accepted oversubscription. Total amount of securities sold is $58,475 in SAFE securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2024-04-12', '2023-04-06', '2022-06-23']
+=== FILE_NUMBER 020-34638 | CIK 0001821934 | Form C 2024-08-19 | DEADLINE 2024-10-28 | TARGET $45,000.00
+filings with this file number: C 2024-08-19; C/A 2024-09-11; C-U 2024-11-04
+  C-U 2024-11-04: progress update text = Total Amount Raised $49,999.49
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-33072 | CIK 0001994173 | Form C 2023-10-18 | DEADLINE 2024-01-16 | TARGET $15,000.30
+filings with this file number: C 2023-10-18; C-U 2024-02-14; C-AR 2024-04-09; C-AR 2025-04-09
+  C-U 2024-02-14: progress update text = At the close of the offering, the issuer closed on $818,730.25 and 943,357 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-04-09', '2024-04-09']
+=== FILE_NUMBER 020-28142 | CIK 0001863058 | Form C 2021-05-24 | DEADLINE 2021-07-23 | TARGET $75,000.00
+filings with this file number: C 2021-05-24; C-W 2021-08-02
+  C-W 2021-08-02: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-33183 | CIK 0001991881 | Form C 2023-11-13 | DEADLINE 2024-02-12 | TARGET $50,000.00
+filings with this file number: C 2023-11-13; C-U 2024-02-21; C-TR 2024-04-11; C-AR 2024-04-11
+  C-U 2024-02-21: progress update text = The Offering closed successfully on 2/13/2024, having received investment commitments of $133,078.18, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: ['2024-04-11']
+=== FILE_NUMBER 020-29051 | CIK 0001887236 | Form C 2021-10-26 | DEADLINE 2022-04-12 | TARGET $10,000.00
+filings with this file number: C-W 2021-10-26; C 2021-10-26
+  C-W 2021-10-26: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: ['2025-05-20', '2023-04-14', '2022-05-02']
+=== FILE_NUMBER 020-31961 | CIK 0001967875 | Form C 2023-03-09 | DEADLINE 2023-11-16 | TARGET $10,000.00
+filings with this file number: C/A 2023-03-09; C 2023-03-09; C/A 2023-03-10; C/A 2023-05-09; C/A 2023-07-06; C/A 2023-09-01; C/A 2023-09-26; C/A 2023-10-11; C/A 2023-11-09; C-U 2023-12-22; C-AR 2024-04-29
+  C-U 2023-12-22: progress update text = End of offering. Issuer closed its offering with estimated gross proceeds of $249,440. The foregoing is in regard only to the amount raised under the Section 4(a)(6) exemption.
+  annual reports (C-AR) by this issuer after the deadline: ['2024-04-29']
+=== FILE_NUMBER 020-32738 | CIK 0001987160 | Form C 2023-08-14 | DEADLINE 2023-10-05 | TARGET $25,000.00
+filings with this file number: C 2023-08-14; C/A 2023-09-05; C/A 2023-09-25; C-U 2023-10-17
+  C-U 2023-10-17: progress update text = Total raised $28,200
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-23752 | CIK 0001721429 | Form C 2017-11-09 | DEADLINE 2018-02-08 | TARGET $10,000.00
+filings with this file number: C 2017-11-09; C-U 2018-02-13; C-AR 2019-04-25; C-AR 2020-04-29
+  C-U 2018-02-13: progress update text = At the close of the offering, the amount closed on is $36,600 and 774 securities sold, final amount subject to change pending final receipt of committed investments
+  annual reports (C-AR) by this issuer after the deadline: ['2020-04-29', '2019-04-25']
+=== FILE_NUMBER 020-34343 | CIK 0001900590 | Form C 2024-06-21 | DEADLINE 2025-04-30 | TARGET $50,000.00
+filings with this file number: C 2024-06-21; C-U 2025-04-02; C-AR 2025-04-16
+  C-U 2025-04-02: progress update text = The final number is $1,234,236.00 in investments.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-05-13']
+=== FILE_NUMBER 020-27310 | CIK 0001831785 | Form C 2020-12-10 | DEADLINE 2021-04-01 | TARGET $25,000.00
+filings with this file number: C 2020-12-10; C-W 2021-01-29
+  C-W 2021-01-29: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-26533 | CIK 0001760488 | Form C 2020-06-19 | DEADLINE 2021-04-30 | TARGET $50,050.00
+filings with this file number: C 2020-06-19; C/A 2020-10-06; C/A 2020-10-06; C/A 2021-03-18; C-U 2021-12-13
+  C-U 2021-12-13: progress update text = The final number is $148,590.00 in investments.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-32791 | CIK 0001990202 | Form C 2023-08-23 | DEADLINE 2023-11-22 | TARGET $15,000.00
+filings with this file number: C 2023-08-23; C-U 2023-12-13
+  C-U 2023-12-13: progress update text = At the close of the offering, the issuer closed on $145,260.3 and 65,605 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-35698 | CIK 0001898169 | Form C 2025-03-24 | DEADLINE 2025-05-30 | TARGET $10,000.00
+filings with this file number: C 2025-03-24; C/A 2025-03-25; C/A 2025-03-28; C/A 2025-04-02; C/A 2025-04-02; C-U 2025-06-05
+  C-U 2025-06-05: progress update text = End of offering. Issuer closed its offering with estimated gross proceeds of $1,490,610. The foregoing is in regard only to the amount raised under the Section 4(a)(6) exemption.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-06-15', '2026-06-15']
+=== FILE_NUMBER 020-36130 | CIK 0001756064 | Form C 2025-07-09 | DEADLINE 2026-04-30 | TARGET $250,000.00
+filings with this file number: C 2025-07-09; C/A 2025-09-05; C-U 2025-09-15
+  C-U 2025-09-15: progress update text = The final number is $836,290 of securities sold, subject to final accounting taking place.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-37216 | CIK 0001955205 | Form C 2026-06-23 | DEADLINE 2027-04-30 | TARGET $50,000.00
+filings with this file number: C 2026-06-23; C-W 2026-08-04
+  C-W 2026-08-04: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-32641 | CIK 0001965106 | Form C 2023-07-19 | DEADLINE 2023-10-28 | TARGET $150,000.00
+filings with this file number: C 2023-07-19; C-U 2024-08-30; C-AR 2024-10-24; C-AR 2025-10-28; C-AR 2026-10-30
+  C-U 2024-08-30: progress update text = At the close of the offering, the issuer closed on $299,420 and 457,424 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-10-30', '2025-10-28', '2024-10-24']
+=== FILE_NUMBER 020-23204 | CIK 0001696945 | Form C 2017-02-06 | DEADLINE 2017-04-29 | TARGET $50,000.00
+filings with this file number: C 2017-02-06; C/A 2017-04-10; C-U 2017-05-02; C-AR 2017-06-16; C-AR 2020-07-08; C-AR 2020-07-23
+  C-U 2017-05-02: progress update text = The amount of securities sold at the close of the offering is 97,556 shares for an amount of $195,112.
+  annual reports (C-AR) by this issuer after the deadline: ['2020-07-23', '2020-07-08', '2017-06-16']
+=== FILE_NUMBER 020-36249 | CIK 0002081120 | Form C 2025-08-12 | DEADLINE 2025-09-25 | TARGET $25,000.00
+filings with this file number: C 2025-08-12; C-U 2025-11-13; C-AR 2026-04-22
+  C-U 2025-11-13: progress update text = Total Amount Raised: 59,990.00
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-22']
+=== FILE_NUMBER 020-34038 | CIK 0002019438 | Form C 2024-04-29 | DEADLINE 2024-07-29 | TARGET $15,000.00
+filings with this file number: C 2024-04-29; C-U 2024-08-13; C-AR 2025-05-02; C-AR 2026-04-30
+  C-U 2024-08-13: progress update text = At the close of the offering, the issuer closed on $113,161.77 and 48,877 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-30', '2025-05-02']
+=== FILE_NUMBER 020-23160 | CIK 0001691942 | Form C 2017-01-13 | DEADLINE 2017-07-15 | TARGET $100,000.00
+filings with this file number: C 2017-01-13; C/A 2017-01-17; C/A 2017-04-24; C-U 2017-08-31; C-AR 2018-04-27; C-AR 2019-04-08; C-AR 2020-05-22; C-AR 2021-04-12; C-AR 2022-04-20; C-AR 2023-05-17; C-AR 2024-12-06; C-AR 2025-07-23; C-TR 2026-10-19
+  C-U 2017-08-31: progress update text = $375,983.30 is our best estimate for the total amount of securities that will be sold.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-07-23', '2024-12-06', '2023-05-17', '2022-04-20', '2021-04-12']
+=== FILE_NUMBER 020-34341 | CIK 0002020401 | Form C 2024-06-20 | DEADLINE 2024-10-18 | TARGET $50,000.00
+filings with this file number: C 2024-06-20; C-U 2024-10-23; C-TR 2025-07-18; C-AR 2025-07-18
+  C-U 2024-10-23: progress update text = The Offering closed successfully on 10/19/2024, having received investment commitments of $73,601, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-07-18']
+=== FILE_NUMBER 020-32062 | CIK 0001962835 | Form C 2023-03-28 | DEADLINE 2024-03-23 | TARGET $10,000.00
+filings with this file number: C 2023-03-28; C/A 2023-05-03; C-W 2023-09-14
+  C-W 2023-09-14: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-37253 | CIK 0002093530 | Form C 2026-07-10 | DEADLINE 2026-08-31 | TARGET $25,000.00
+filings with this file number: C 2026-07-10; C/A 2026-08-13; C-U 2026-09-10
+  C-U 2026-09-10: progress update text = Offering closed successfully at $49,942.41
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-33976 | CIK 0002017218 | Form C 2024-04-12 | DEADLINE 2024-05-31 | TARGET $40,000.00
+filings with this file number: C 2024-04-12; C-W 2024-05-15
+  C-W 2024-05-15: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-27407 | CIK 0001835501 | Form C 2020-12-29 | DEADLINE 2021-08-28 | TARGET $10,000.00
+filings with this file number: C 2020-12-29; C/A 2021-03-03; C/A 2021-04-21; C-AR 2021-04-27; C-AR/A 2021-07-27; C/A 2021-07-28; C-U 2021-08-31; C-AR 2024-04-23; C-AR 2025-04-30
+  C-U 2021-08-31: progress update text = At the close of the offering, the issuer closed on $164,570 and 18,161 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-04-30', '2024-04-23']
+=== FILE_NUMBER 020-23921 | CIK 0001727469 | Form C 2018-01-18 | DEADLINE 2018-03-16 | TARGET $40,000.00
+filings with this file number: C 2018-01-18; C-W 2018-03-12
+  C-W 2018-03-12: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-31957 | CIK 0001883555 | Form C 2023-03-08 | DEADLINE 2023-04-30 | TARGET $14,999.94
+filings with this file number: C 2023-03-08; C-U 2023-05-02
+  C-U 2023-05-02: progress update text = At the close of the offering, the issuer closed on $40,957.29 and 254628 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-05-01', '2024-04-29']
+=== FILE_NUMBER 020-33441 | CIK 0001998336 | Form C 2023-12-27 | DEADLINE 2024-03-25 | TARGET $143,280.00
+filings with this file number: C 2023-12-27; C-U 2024-04-02
+  C-U 2024-04-02: progress update text = Project has reached its Maximum Offering Amount within the Offering Period.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-05-19', '2025-05-19']
+=== FILE_NUMBER 020-36789 | CIK 0002108238 | Form C 2026-02-09 | DEADLINE 2026-03-20 | TARGET $20,000.00
+filings with this file number: C 2026-02-09; C/A 2026-03-12; C-U 2026-04-22
+  C-U 2026-04-22: progress update text = Total Raised: 22,845.00
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-28580 | CIK 0001860883 | Form C 2021-08-16 | DEADLINE 2021-08-16 | TARGET $50,000.00
+filings with this file number: C-U 2021-08-16; C 2021-08-16; C-AR 2021-08-23; C-AR 2023-05-31; C-AR 2024-09-11
+  C-U 2021-08-16: progress update text = The previous CF offering closed on April 8, 2021, and sold 618,041 shares of Class A Preferred Units at a price of $1 per Unit or $618,041.
+  annual reports (C-AR) by this issuer after the deadline: ['2024-09-11', '2023-05-31', '2021-08-23']
+=== FILE_NUMBER 020-30970 | CIK 0001942648 | Form C 2022-09-23 | DEADLINE 2022-12-22 | TARGET $10,000.00
+filings with this file number: C 2022-09-23; C-U 2022-12-29
+  C-U 2022-12-29: progress update text = At the close of the offering, the issuer closed on $121,400 and 145,850 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-27843 | CIK 0001851236 | Form C 2021-03-24 | DEADLINE 2021-05-14 | TARGET $50,000.00
+filings with this file number: C 2021-03-24; C-U 2021-05-21; C-U 2021-11-08; C-AR 2022-05-02; C-TR 2023-05-11
+  C-U 2021-05-21: progress update text = The issuer raised investment commitments of $250,000 by 2,500 Solar Refinance Notes (debt securities) with 44 investors during the offering period. Payments are still being processed; the exact amount has yet to be determined.
+  C-U 2021-11-08: progress update text = The issuer closed on $244,500 of debt notes. The funding portal was granted $4,800 of securities as compensation.
+  annual reports (C-AR) by this issuer after the deadline: ['2022-05-02']
+=== FILE_NUMBER 020-26338 | CIK 0001805056 | Form C 2020-04-23 | DEADLINE 2020-08-15 | TARGET $25,000.00
+filings with this file number: C 2020-04-23; C/A 2020-06-17; C-U 2020-08-17; C-AR 2021-02-03; C-AR 2022-04-06; C-AR/A 2022-04-19; C-AR 2023-03-15; C-TR 2024-02-27
+  C-U 2020-08-17: progress update text = The Offering closed successfully on 8/16/2020, having received investment commitments of $958,891, although a final accounting has not taken place."
+  annual reports (C-AR) by this issuer after the deadline: ['2024-02-27', '2023-03-15', '2022-04-19', '2022-04-06', '2021-02-03']
+=== FILE_NUMBER 020-27987 | CIK 0001733215 | Form C 2021-04-26 | DEADLINE 2021-09-30 | TARGET $25,000.00
+filings with this file number: C 2021-04-26; C/A 2021-04-27; C/A 2021-09-14; C-U 2021-10-04; C-AR 2022-04-29; C-AR 2023-04-27; C-AR 2024-04-29; C-TR 2024-05-01
+  C-U 2021-10-04: progress update text = The Offering closed successfully on 10/01/2021, having received investment commitments of $373,283.00, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: ['2024-04-29', '2023-04-27', '2022-04-29']
+=== FILE_NUMBER 020-33716 | CIK 0001737022 | Form C 2024-02-29 | DEADLINE 2024-04-26 | TARGET $50,000.00
+filings with this file number: C 2024-02-29; C-U 2024-05-03; C-AR 2025-04-30
+  C-U 2024-05-03: progress update text = The Offering closed successfully on 4/27/2024, having received investment commitments of $183,632, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: ['2025-04-30']
+=== FILE_NUMBER 020-23919 | CIK 0001724714 | Form C 2018-01-16 | DEADLINE 2018-03-23 | TARGET $25,000.00
+filings with this file number: C 2018-01-16; C/A 2018-01-17; C-U 2018-03-29; C-AR 2018-04-30; C-AR 2019-04-30; C-AR 2020-06-11; C-AR 2021-04-30; C-AR 2023-04-28; C-AR 2025-04-23; C-AR 2026-04-29
+  C-U 2018-03-29: progress update text = The issuer raised approximately $725,000 during the offering period. Payment are still being processed; the exact amount has yet to be determined.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-29', '2025-04-23', '2023-04-28', '2021-04-30', '2020-06-11']
+=== FILE_NUMBER 020-30513 | CIK 0001917224 | Form C 2022-07-13 | DEADLINE 2023-04-07 | TARGET $25,000.00
+filings with this file number: C 2022-07-13; C/A 2022-09-09; C-U 2023-02-15
+  C-U 2023-02-15: progress update text = The Offering closed successfully on 2/4/2023, having received investment commitments of $47,600, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-29362 | CIK 0001897059 | Form C 2021-12-15 | DEADLINE 2022-03-11 | TARGET $100,000.00
+filings with this file number: C 2021-12-15; C-U 2022-03-16
+  C-U 2022-03-16: progress update text = At the close of the offering, the issuer closed on $250,000. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-29639 | CIK 0001885460 | Form C 2022-02-03 | DEADLINE 2022-04-15 | TARGET $10,000.00
+filings with this file number: C 2022-02-03; C-U 2022-04-22
+  C-U 2022-04-22: progress update text = At the close of the offering, the issuer closed on $27,200. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-28598 | CIK 0001708246 | Form C 2021-08-19 | DEADLINE 2022-04-30 | TARGET $50,004.16
+filings with this file number: C 2021-08-19; C-U 2022-05-05
+  C-U 2022-05-05: progress update text = The final number is $1,015,137.00 in investments.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-21', '2025-04-30', '2024-04-29', '2023-04-14', '2022-05-03']
+=== FILE_NUMBER 020-26519 | CIK 0001801613 | Form C 2020-06-16 | DEADLINE 2021-07-31 | TARGET $25,000.00
+filings with this file number: C 2020-06-16; C/A 2020-11-25; C-AR 2021-05-03; C/A 2021-05-03; C-U 2021-07-27; C-AR 2022-09-09; C-AR 2023-12-27
+  C-U 2021-07-27: progress update text = The Offering closed successfully on 7/27/2021, having received investment commitments of $1,861,109.23, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: ['2023-12-27', '2022-09-09']
+=== FILE_NUMBER 020-29144 | CIK 0001719420 | Form C 2021-11-10 | DEADLINE 2022-05-02 | TARGET $10,012.20
+filings with this file number: C 2021-11-10; C/A 2021-11-15; C/A 2022-01-27; C/A 2022-01-28; C/A 2022-05-02; C/A 2022-05-02; C-U 2022-06-23; C-U 2022-11-15; C-U-W 2022-11-15
+  C-U 2022-06-23: progress update text = End of offering. Issuer closed its offering with estimated gross proceeds of $220,466. The foregoing is in regard only to the amount raised under the Section 4(a)(6) exemption.
+  C-U 2022-11-15: progress update text = End of offering. Issuer closed its offering with estimated gross proceeds of $4,989,844. The foregoing is in regard only to the amount raised under the Section 4(a)(6) exemption.
+  C-U-W 2022-11-15: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: ['2026-06-23', '2026-04-17', '2026-04-17', '2023-05-02']
+=== FILE_NUMBER 020-26113 | CIK 0001677789 | Form C 2020-02-13 | DEADLINE 2021-01-06 | TARGET $10,000.00
+filings with this file number: C 2020-02-13; C/A 2020-02-18; C/A 2020-04-28; C/A 2020-05-27; C/A 2020-06-29; C/A 2020-08-25; C/A 2020-09-25; C/A 2020-11-23; C-U 2021-01-11
+  C-U 2021-01-11: progress update text = At the close of the offering, the issuer closed on $26,372.50 and 11,353 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-24115 | CIK 0001734702 | Form C 2018-03-23 | DEADLINE 2018-05-22 | TARGET $10,000.31
+filings with this file number: C 2018-03-23; C/A 2018-03-26; C-U 2018-05-23; C-AR 2019-04-19
+  C-U 2018-05-23: progress update text = End of offering. Issuer raised an estimated $106,983.
+  annual reports (C-AR) by this issuer after the deadline: ['2019-04-19']
+=== FILE_NUMBER 020-34510 | CIK 0002030352 | Form C 2024-07-29 | DEADLINE 2024-10-28 | TARGET $14,999.82
+filings with this file number: C 2024-07-29; C/A 2024-09-09; C/A 2024-09-10; C-U 2024-11-08
+  C-U 2024-11-08: progress update text = At the close of the offering, the issuer closed on $0.00 and 0 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-26735 | CIK 0001799689 | Form C 2020-08-03 | DEADLINE 2020-10-31 | TARGET $25,000.00
+filings with this file number: C 2020-08-03; C/A 2020-08-11; C-U 2020-11-02; C-AR 2021-04-06; C-AR 2022-04-29; C-AR 2023-04-28
+  C-U 2020-11-02: progress update text = The Offering closed successfully on 11/01/2020, having received investment commitments of $334,989, although a final accounting has not taken place.
+  annual reports (C-AR) by this issuer after the deadline: ['2023-04-28', '2022-04-29', '2021-04-06']
+=== FILE_NUMBER 020-26400 | CIK 0001810055 | Form C 2020-05-15 | DEADLINE 2020-09-18 | TARGET $100,000.00
+filings with this file number: C 2020-05-15; C/A 2020-07-17; C/A 2020-08-04; C-AR 2022-01-07; C-AR 2023-10-03; C-U 2023-10-03; C-AR 2024-08-20; C-AR 2026-07-23; C-AR 2026-07-23
+  C-U 2023-10-03: progress update text = The final number is $4,152,088 in investments.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-07-23', '2026-07-23', '2024-08-20', '2023-10-03', '2022-01-07']
+=== FILE_NUMBER 020-31337 | CIK 0001937457 | Form C 2022-11-17 | DEADLINE 2023-04-17 | TARGET $25,000.00
+filings with this file number: C 2022-11-17; C-U 2023-04-18
+  C-U 2023-04-18: progress update text = OFFERING MINIMUM WAS NOT MET; FUNDS TO BE RETURNED TO INVESTORS.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-36088 | CIK 0002068678 | Form C 2025-06-26 | DEADLINE 2025-12-08 | TARGET $19,999.80
+filings with this file number: C 2025-06-26; C-U 2025-07-08; C/A 2025-07-14; C/A 2025-09-16; C-U 2026-01-09; C-AR 2026-04-15
+  C-U 2025-07-08: progress update text = The issuer has raised over 100% ($148,999.85) of the offering target amount ($123,999.48).
+  C-U 2026-01-09: progress update text = At the close of the offering, the issuer closed on $542,231.94 and 179,579 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-15']
+=== FILE_NUMBER 020-33600 | CIK 0002010344 | Form C 2024-02-05 | DEADLINE 2025-02-05 | TARGET $5,150.00
+filings with this file number: C 2024-02-05; C/A 2024-03-07; C-W 2024-05-07
+  C-W 2024-05-07: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-32494 | CIK 0001981848 | Form C 2023-06-16 | DEADLINE 2023-08-18 | TARGET $25,000.00
+filings with this file number: C 2023-06-16; C-U 2023-09-01
+  C-U 2023-09-01: progress update text = At the close of the offering, the issuer closed on $65,900. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-23688 | CIK 0001718385 | Form C 2017-10-19 | DEADLINE 2017-11-04 | TARGET $50,000.00
+filings with this file number: C 2017-10-19; C-U 2017-12-28
+  C-U 2017-12-28: progress update text = The issuer raised approximately $111,455 during the offering period. Payments are still being processed; the exact amount has yet to be determined.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-35841 | CIK 0002063609 | Form C 2025-04-30 | DEADLINE 2025-12-01 | TARGET $20,000.00
+filings with this file number: C 2025-04-30; C-U 2025-06-06; C/A 2025-07-07; C-U 2025-07-08; C/A 2025-10-22; C-U 2025-12-11; C-AR 2026-04-14
+  C-U 2025-06-06: progress update text = The issuer has raised over 50% ($73,646.83) of the offering target amount ($124,000.00).
+  C-U 2025-07-08: progress update text = The issuer has raised over 100% ($134,110.91) of the offering target amount ($124,000.00). 
+  C-U 2025-12-11: progress update text = At the close of the offering, the issuer closed on $139,913 and 0 number of securities
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-14']
+=== FILE_NUMBER 020-32882 | CIK 0001954608 | Form C 2023-09-13 | DEADLINE 2024-03-10 | TARGET $1,000,000.00
+filings with this file number: C 2023-09-13; C-U 2024-04-08; C-AR 2024-04-30; C-AR 2025-05-01; C-AR/A 2025-05-05; C-AR 2026-04-30
+  C-U 2024-04-08: progress update text = Total offering proceeds amounted to $2,423,500 from 1,024 purchasers.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-30', '2025-05-05', '2025-05-01', '2024-04-30']
+=== FILE_NUMBER 020-24422 | CIK 0001744757 | Form C 2018-06-27 | DEADLINE 2020-03-13 | TARGET $10,000.80
+filings with this file number: C 2018-06-27; C/A 2018-06-28; C-U 2018-08-16; C-AR 2019-04-25; C/A 2019-08-14; C/A 2019-09-30; C/A 2019-10-30; C/A 2020-01-27; C/A 2020-02-28; C/A 2020-03-06; C-U 2020-03-16; C-AR 2020-06-02; C-AR 2021-06-04; C-TR 2022-03-15; C-AR 2025-10-27; C-AR 2026-04-22
+  C-U 2018-08-16: progress update text = End of offering. Issuer raised an estimated $106,999.
+  C-U 2020-03-16: progress update text = End of offering. Issuer closed its offering with estimated gross proceeds of $902,952. The foregoing is in regard only to the amount raised under the Section 4(a)(6) exemption.
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-22', '2025-10-27', '2021-06-04', '2020-06-02']
+=== FILE_NUMBER 020-35442 | CIK 0001844273 | Form C 2025-01-24 | DEADLINE 2025-04-24 | TARGET $123,999.70
+filings with this file number: C 2025-01-24; C-U 2025-04-07
+  C-U 2025-04-07: progress update text = The Issuer raised $0 and closed on no securities. 
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-25480 | CIK 0001766426 | Form C 2019-07-03 | DEADLINE 2019-12-03 | TARGET $10,000.00
+filings with this file number: C 2019-07-03; C/A 2019-07-25; C/A 2019-10-03; C-U 2019-12-05; C-U 2022-10-11
+  C-U 2019-12-05: progress update text = At the close of the offering, the issuer closed on $427,680 and 53,804 number of securities.
+  C-U 2022-10-11: progress update text = Adjustment to the initial Form C-U filing. At the close of the offering, the issuer closed on $4215,576 and 52,290 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2020-05-29']
+=== FILE_NUMBER 020-29007 | CIK 0001888853 | Form C 2021-10-20 | DEADLINE 2022-04-19 | TARGET $9,999.00
+filings with this file number: C 2021-10-20; C-U 2022-04-22; C-AR 2022-05-02; C-TR 2022-07-20
+  C-U 2022-04-22: progress update text = At the close of the offering, the issuer closed on $158,226.93 and 151,203 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: ['2022-05-02']
+=== FILE_NUMBER 020-25130 | CIK 0001765315 | Form C 2019-01-30 | DEADLINE 2019-04-30 | TARGET $50,000.00
+filings with this file number: C 2019-01-30; C/A 2019-03-15; C-W 2019-05-01
+  C-W 2019-05-01: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-33223 | CIK 0001999529 | Form C 2023-11-16 | DEADLINE 2023-12-18 | TARGET $20,000.00
+filings with this file number: C/A 2023-11-16; C 2023-11-16; C-U 2023-12-19
+  C-U 2023-12-19: progress update text = Total raised $35,000
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-36680 | CIK 0002100860 | Form C 2025-12-16 | DEADLINE 2026-02-28 | TARGET $10,000.00
+filings with this file number: C 2025-12-16; C-U 2026-02-02; C-U 2026-02-02; C-AR 2026-04-28; C-U 2026-05-01
+  C-U 2026-02-02: progress update text = As of 1-14-26, Sambrosa Care Inc. has received investment commitments equal to 50% and 100% of the target offering amount disclosed in its Form C.
+  C-U 2026-02-02: progress update text = As of 1-14-26, Sambrosa Care Inc. has received investment commitments equal to 50% and 100% of the target offering amount disclosed in its Form C.
+  C-U 2026-05-01: progress update text = The Issuer has completed its Regulation Crowdfunding offering. As of the close of the offering, the Issuer has raised aggregate gross proceeds of $134,975
+  annual reports (C-AR) by this issuer after the deadline: ['2026-04-28']
+=== FILE_NUMBER 020-26277 | CIK 0001807941 | Form C 2020-03-30 | DEADLINE 2020-05-15 | TARGET $20,000.00
+filings with this file number: C 2020-03-30; C-U 2020-06-16; C-AR 2021-04-27
+  C-U 2020-06-16: progress update text = Total amount raised $40,863
+  annual reports (C-AR) by this issuer after the deadline: ['2021-04-27']
+=== FILE_NUMBER 020-29861 | CIK 0001713137 | Form C 2022-03-17 | DEADLINE 2022-06-15 | TARGET $9,999.60
+filings with this file number: C 2022-03-17; C-AR 2022-04-28; C/A 2022-05-03; C-U 2022-06-16; C-TR 2024-03-18
+  C-U 2022-06-16: progress update text = At the close of the offering, the issuer closed on $0 and 0 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-32545 | CIK 0001870374 | Form C 2023-06-26 | DEADLINE 2023-07-26 | TARGET $15,000.00
+filings with this file number: C 2023-06-26; C-U 2023-08-25
+  C-U 2023-08-25: progress update text = Total raised $21,650.00
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-25881 | CIK 0001794407 | Form C 2019-11-21 | DEADLINE 2020-07-17 | TARGET $25,000.00
+filings with this file number: C 2019-11-21; C/A 2020-02-06; C/A 2020-03-03; C/A 2020-04-17; C-U 2020-07-28
+  C-U 2020-07-28: progress update text = At the close of the offering, the issuer closed on $54,500. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-32263 | CIK 0001954448 | Form C 2023-05-08 | DEADLINE 2024-04-29 | TARGET $50,000.00
+filings with this file number: C 2023-05-08; C-W 2023-05-24
+  C-W 2023-05-24: progress update text = (none)
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-25214 | CIK 0001766521 | Form C 2019-03-01 | DEADLINE 2019-06-05 | TARGET $25,000.00
+filings with this file number: C 2019-03-01; C-U 2019-06-06; C-TR 2020-01-08
+  C-U 2019-06-06: progress update text = The offering successfully closed on June 5, 2019 with $36,110.00 raised from 57 investors, although a final accounting has not been completed.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-25617 | CIK 0001785044 | Form C 2019-09-05 | DEADLINE 2019-12-05 | TARGET $10,000.00
+filings with this file number: C 2019-09-05; C/A 2019-10-11; C-AR 2020-05-22; C-U 2020-11-13; C-AR 2020-11-23; C-U 2022-10-07
+  C-U 2020-11-13: progress update text = The amount of securities sold at the close of the offering is $90,500 in Convertible Promissory Notes.
+  C-U 2022-10-07: progress update text = The amount of securities sold at the close of the offering is $88,725 in Convertible Promissory Notes.
+  annual reports (C-AR) by this issuer after the deadline: ['2020-11-23', '2020-05-22']
+=== FILE_NUMBER 020-32091 | CIK 0001971629 | Form C 2023-03-31 | DEADLINE 2023-05-03 | TARGET $25,000.00
+filings with this file number: C 2023-03-31; C-U 2023-05-24
+  C-U 2023-05-24: progress update text = Total raised $44,325.00
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-34202 | CIK 0002024304 | Form C 2024-05-28 | DEADLINE 2024-08-26 | TARGET $15,000.00
+filings with this file number: C 2024-05-28; C-U 2024-11-21
+  C-U 2024-11-21: progress update text = At the close of the offering, the issuer closed on $0.00 and 0 number of securities.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-29844 | CIK 0001889431 | Form C 2022-03-15 | DEADLINE 2022-06-10 | TARGET $100,000.00
+filings with this file number: C 2022-03-15; C/A 2022-06-03; C-U 2022-07-28
+  C-U 2022-07-28: progress update text = At the close of the offering, the issuer closed on $62,900. The funds are currently being processed. The actual amount may be lower.
+  annual reports (C-AR) by this issuer after the deadline: none
+=== FILE_NUMBER 020-25182 | CIK 0001768151 | Form C 2019-02-15 | DEADLINE 2019-04-12 | TARGET $25,000.00
+filings with this file number: C/A 2019-02-15; C 2019-02-15; C-U 2019-04-10; C-AR 2020-06-15; C-AR 2021-04-29
+  C-U 2019-04-10: progress update text = The issuer raised approximately $83,000 during the offering period. Payment are still being processed; the exact amount has yet to be determined.
+  annual reports (C-AR) by this issuer after the deadline: ['2021-04-29', '2020-06-15']

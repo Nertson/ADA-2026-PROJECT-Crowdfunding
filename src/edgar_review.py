@@ -11,7 +11,9 @@ environment variable, which the user sets.
 
 Usage (from the repo root)::
 
-    SEC_UA="Your Name your.email@example.com" python -m src.edgar_review
+    SEC_UA="Your Name your.email@example.com" python -m src.edgar_review       # sample of 50
+    SEC_UA="Your Name your.email@example.com" python -m src.edgar_review \\
+        --sample data/processed/manual_check_100.csv --out data/processed/edgar_evidence_100.txt
 """
 from __future__ import annotations
 
@@ -70,17 +72,22 @@ def evidence_block(row: pd.Series, headers: dict) -> list[str]:
     return lines
 
 
-def main() -> None:
+def main(sample: Path = SAMPLE, out: Path = EVIDENCE) -> None:
     headers = {"User-Agent": os.environ["SEC_UA"]}
     # Shuffled so the order does not reveal the sampling strata (success / failure / withdrawn).
-    rows = pd.read_csv(SAMPLE, dtype=str)[BLIND_COLUMNS].sample(frac=1, random_state=7)
+    rows = pd.read_csv(sample, dtype=str)[BLIND_COLUMNS].sample(frac=1, random_state=7)
     lines = []
     for _, row in rows.iterrows():
         lines += evidence_block(row, headers)
         print(row.FILE_NUMBER, flush=True)
-    EVIDENCE.write_text("\n".join(lines) + "\n")
-    print(f"Wrote {EVIDENCE.relative_to(ROOT)}")
+    out.write_text("\n".join(lines) + "\n")
+    print(f"Wrote {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument("--sample", type=Path, default=SAMPLE, help="CSV with the columns " + ", ".join(BLIND_COLUMNS))
+    p.add_argument("--out", type=Path, default=EVIDENCE, help="evidence file to write")
+    args = p.parse_args()
+    main(args.sample.resolve(), args.out.resolve())
