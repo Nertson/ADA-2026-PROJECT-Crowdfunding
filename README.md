@@ -15,11 +15,13 @@ issuer raises a Regulation D round (Form D) within 24 months?
 | `src/targets.py` | Builds the success and Form D targets |
 | `src/features.py` | Builds the explanatory variables (Form C terms and financials, issuer, platform, regulatory periods, lagged FRED series, constant dollars) |
 | `src/explore.py` | Helpers for descriptive rates and plots |
+| `src/edgar_review.py` | Fetches the EDGAR filings of the 50 sampled offerings → `data/processed/edgar_evidence.txt`, for a blind review of the success target |
 | `notebooks/00_feasibility.ipynb` | Checks the data can support the research question |
 | `notebooks/02_clean.ipynb` | Builds the offering table → `data/processed/offerings.parquet` |
 | `notebooks/03_features.ipynb` | Builds the explanatory variables → `data/processed/features.parquet` |
 | `notebooks/04_explore.ipynb` | Descriptive statistics, missing values, distributions, Form D and success rates by year/platform/security, correlations |
-| `data/processed/` | Derived files (`offerings.parquet` is rebuilt, not committed; `manual_check_sample.csv` is filled by hand) |
+| `data/processed/` | Derived files: `*.parquet` are rebuilt, not committed; `manual_check_sample.csv` (50 sampled offerings), `edgar_evidence.txt` and `llm_review.csv` (blind review, see below) are committed |
+| `reports/llm_review_prompt.md` | Prompt and settings of the blind LLM review |
 | `paper/` | Paper (SIAM style) |
 
 ## Reproduce
@@ -38,6 +40,19 @@ Then run the notebooks in order, each top to bottom in a fresh kernel.
 | `04_explore` | < 1 min | < 2 GB |
 
 Times measured on a laptop (Apple Silicon); Nuvolos may be slower.
+
+### Validation of the success target (optional to re-run)
+
+The last section of `00_feasibility` compares the parser with a blind review of the EDGAR filings of 50 sampled
+offerings. Its inputs are committed, so the notebook needs no network. To fetch the evidence again
+(~1 min, ~200 SEC requests; the SEC requires a User-Agent naming a contact):
+
+```bash
+SEC_UA="Your Name your.email@example.com" python -m src.edgar_review
+```
+
+The review itself (`data/processed/llm_review.csv`) was produced once by an LLM (Claude Sonnet) and is saved,
+not regenerated; `reports/llm_review_prompt.md` states the prompt, model and date.
 
 ## Data and licences
 
